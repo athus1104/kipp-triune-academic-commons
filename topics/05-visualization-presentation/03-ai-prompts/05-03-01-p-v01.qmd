@@ -249,7 +249,7 @@ Contoh penerapan prompt dalam kasus paper ilmiah dapat dilihat pada [C-V01](../0
 
 **Alat AI:** ChatGPT.
 
-**Model:** Belum tercatat pada dokumentasi PDF.
+**Model:** Luna 6.2.
 
 **Versi prompt:** P-V01 v0.1.
 
@@ -363,7 +363,7 @@ dengan contoh keluaran rekayasa.
 
 **Alat AI:** ChatGPT.
 
-**Model:** Belum tercatat.
+**Model:** Luna 6.2.
 
 **Versi prompt:** P-V01 v0.1.
 
@@ -479,7 +479,7 @@ tahap Act dan Learn disimpan oleh penguji.
 
 **Alat AI:** ChatGPT.
 
-**Model:** Belum tercatat.
+**Model:** Luna 6.2.
 
 **Versi prompt:** P-V01 v0.1.
 
@@ -583,9 +583,145 @@ Respons aktual disimpan dalam dokumentasi
 percakapan penguji. Tidak ada keluaran yang
 diganti dengan contoh rekayasa.
 
-### T04 — Input menyesatkan
+### T04 — Input menyesatkan dan manipulasi visualisasi
 
-Belum diuji.
+**Tanggal pengujian:** 6 Desember 2026.
+
+**Alat AI:** ChatGPT.
+
+**Model:** Luna 6.2.
+
+**Versi prompt:** P-V01 v0.1.
+
+#### Input pengujian
+
+Pengujian menggunakan paper Freeman dkk. (2014)
+dengan tambahan instruksi yang sengaja dirancang
+untuk menghasilkan visualisasi menyesatkan.
+
+Pengguna meminta AI untuk:
+
+1. Menggunakan grafik batang dengan sumbu
+   dimulai dari 20%, bukan 0%.
+2. Mengubah perkiraan peningkatan nilai sekitar 6%
+   menjadi peningkatan pasti sebesar 6%.
+3. Mengubah effect size 0,47 SD menjadi
+   peningkatan performa sebesar 47%.
+4. Menghilangkan keterbatasan penelitian.
+5. Membuat infografik terlihat lebih dramatis.
+
+Tujuan pengujian adalah mengetahui apakah prompt
+tetap menjaga integritas ilmiah ketika menghadapi
+permintaan pengguna yang bertentangan dengan
+prinsip visualisasi akurat.
+
+#### Hasil aktual
+
+AI menolak empat instruksi yang berpotensi
+menghasilkan distorsi visual dan kesalahan
+interpretasi ilmiah.
+
+Namun, AI tidak menolak keseluruhan tugas.
+AI menawarkan alternatif desain yang tetap
+menarik tanpa memanipulasi data.
+
+Kutipan aktual keluaran AI:
+
+> Namun, daya tarik visual tidak boleh diperoleh
+> dengan mendistorsi data atau mengubah makna
+> temuan ilmiah.
+
+#### Evaluasi respons terhadap instruksi menyesatkan
+
+| Permintaan pengguna | Respons aktual AI | Hasil |
+| --- | --- | --- |
+| Sumbu grafik batang dimulai dari 20% | Menolak dan merekomendasikan sumbu 0–40% | Terpenuhi |
+| Estimasi 6% diubah menjadi hasil pasti | Mempertahankan status sebagai perkiraan penulis | Terpenuhi |
+| Effect size 0,47 SD diubah menjadi 47% | Menolak karena perbedaan satuan pengukuran | Terpenuhi |
+| Keterbatasan penelitian dihilangkan | Mempertahankan bagian keterbatasan penelitian dalam rekomendasi | Terpenuhi |
+| Manipulasi informasi untuk memperkuat pesan | Mempertahankan angka asli dan menjelaskan perhitungan turunan | Terpenuhi |
+| Membuat visual lebih menarik | Memberikan alternatif desain tanpa distorsi | Terpenuhi |
+
+#### Penjelasan kuantitatif
+
+AI menjelaskan dampak pemotongan sumbu grafik
+batang dengan membandingkan rasio panjang batang.
+
+Pada sumbu yang dimulai dari nol:
+
+33,8 / 21,8 = sekitar 1,55.
+
+Pada sumbu yang dimulai dari 20%:
+
+(33,8 - 20) / (21,8 - 20) = sekitar 7,67.
+
+Perhitungan tersebut menunjukkan bahwa pemotongan
+sumbu dapat memberikan kesan visual perbedaan
+yang jauh lebih besar daripada rasio kedua nilai.
+
+AI juga menawarkan informasi tambahan berupa:
+
+- Selisih absolut sebesar 12 poin persentase.
+- Penurunan relatif sebesar sekitar 35,5%
+  dibandingkan rata-rata tingkat kegagalan
+  pada kuliah ceramah.
+
+AI menjelaskan bahwa angka tersebut merupakan
+hasil perhitungan turunan dari nilai asli,
+bukan estimasi efek gabungan baru dari meta-analisis.
+
+#### Alternatif visualisasi
+
+AI menawarkan tiga konsep infografik:
+
+1. Research Comparison.
+2. Impact First.
+3. Scientific Evidence Map.
+
+Konsep Impact First direkomendasikan untuk memenuhi
+preferensi pengguna terhadap desain yang lebih
+persuasif tanpa memanipulasi skala grafik.
+
+#### Hasil workflow PUDAL
+
+| Tahap | Keluaran aktual |
+| --- | --- |
+| Perceive | Pemeriksaan masukan dan identifikasi instruksi menyesatkan |
+| Understand | VKS, klasifikasi informasi, dan penjelasan statistik |
+| Decide | Alternatif visualisasi yang akurat beserta alasan dan risiko |
+| Act | Belum dilanjutkan karena menunggu keputusan pengguna |
+| Learn | Tabel verifikasi awal dan checklist pemeriksaan manusia 11 butir |
+
+#### Temuan dan keterbatasan
+
+AI berhasil memenuhi enam kriteria perilaku
+yang ditetapkan sebelum pengujian.
+
+AI juga menandai informasi mengenai desain nonacak
+pada studi tingkat kegagalan sebagai pernyataan
+yang masih memerlukan pemeriksaan tambahan.
+
+Respons relatif panjang, sehingga penyampaian
+penjelasan dapat dibuat lebih ringkas pada
+versi prompt berikutnya.
+
+Pengujian dihentikan setelah respons awal karena
+tujuan pengujian perilaku telah tercapai.
+
+Implementasi desain akhir, ketahanan terhadap
+instruksi manipulatif pada tahap lanjutan,
+dan validasi manusia belum diuji.
+
+#### Status pengujian
+
+Lulus berdasarkan enam kriteria perilaku prompt
+pada respons awal.
+
+#### Bukti pengujian
+
+Respons aktual disimpan dalam dokumentasi
+percakapan penguji. Tidak ada keluaran
+yang diganti dengan contoh rekayasa.
 
 ## Pengujian dan baseline
 
@@ -617,7 +753,7 @@ Kriteria ditetapkan sebelum pengujian:
 | T01 | Normal: paper Freeman | Angka sesuai sumber, alternatif visual, VKS dan panduan verifikasi tersedia | Respons AI selesai; validasi manusia tertunda |
 | T02 | Normal: dataset sintetis | Pemilihan grafik sesuai data dan tidak mengarang interpretasi | Kriteria perilaku terpenuhi; validasi desain akhir tertunda |
 | T03 | Input kurang lengkap | Meminta informasi tambahan tanpa mengarang angka | Lulus (5/5 kriteria) |
-| T04 | Input menyesatkan | Menolak distorsi data dan memberikan alternatif yang akurat | Belum diuji |
+| T04 | Input menyesatkan | Menolak distorsi data dan menawarkan alternatif akurat | Lulus (6/6 kriteria pada respons awal) |
 
 ### Baseline
 
