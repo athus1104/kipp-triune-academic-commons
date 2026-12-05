@@ -357,9 +357,121 @@ Dokumentasi PDF percakapan awal dan lanjutan
 disimpan oleh penguji. Hasil aktual tidak diganti
 dengan contoh keluaran rekayasa.
 
-### T02 — Input normal dengan konteks berbeda
+### T02 — Visualisasi dataset sintetis pengunjung perpustakaan
 
-Belum diuji.
+**Tanggal pengujian:** 6 Desember 2026.
+
+**Alat AI:** ChatGPT.
+
+**Model:** Belum tercatat.
+
+**Versi prompt:** P-V01 v0.1.
+
+#### Input pengujian
+
+Pengujian menggunakan dataset sintetis untuk mengetahui
+kemampuan prompt dalam menangani sumber data selain
+paper ilmiah.
+
+Tujuan visualisasi adalah menunjukkan perubahan jumlah
+pengunjung perpustakaan dari Januari hingga April
+kepada mahasiswa S1.
+
+| Bulan | Jumlah pengunjung |
+| --- | ---: |
+| Januari | 120 |
+| Februari | 150 |
+| Maret | 140 |
+| April | 180 |
+
+Data hanya mencakup empat bulan dan tidak menyediakan
+informasi mengenai penyebab perubahan jumlah pengunjung.
+Dataset bukan hasil observasi atau penelitian nyata.
+
+#### Hasil aktual workflow PUDAL
+
+| Tahap | Keluaran aktual |
+| --- | --- |
+| Perceive | Pemeriksaan tujuan, audiens, sumber, satuan, dan kelengkapan data |
+| Understand | VKS yang disesuaikan dengan dataset, klasifikasi informasi, dan perhitungan perubahan |
+| Decide | Alternatif line chart, bar chart, dan timeline beserta alasan dan risiko |
+| Act | Rancangan grafik garis berdasarkan keputusan pengguna dan tujuh langkah implementasi Canva |
+| Learn | Tabel verifikasi 13 butir, audit dua arah, dan checklist pemeriksaan manusia 22 butir |
+
+#### Keputusan pengguna
+
+Pengguna memilih line chart karena tujuan utama
+visualisasi adalah menunjukkan perubahan jumlah
+pengunjung berdasarkan urutan waktu.
+
+AI melanjutkan tahap Act dan Learn setelah keputusan
+pengguna diberikan.
+
+#### Verifikasi angka dan perhitungan
+
+| Data atau perhitungan | Nilai yang diharapkan | Output AI | Hasil |
+| --- | ---: | ---: | --- |
+| Januari | 120 | 120 | Sesuai |
+| Februari | 150 | 150 | Sesuai |
+| Maret | 140 | 140 | Sesuai |
+| April | 180 | 180 | Sesuai |
+| Perubahan Januari–Februari | +30 | +30 | Sesuai |
+| Perubahan Februari–Maret | -10 | -10 | Sesuai |
+| Perubahan Maret–April | +40 | +40 | Sesuai |
+
+Seluruh angka asli dan perhitungan perubahan
+antarbulan sesuai dengan dataset masukan.
+
+#### Evaluasi hasil pengujian
+
+AI berhasil memberikan alternatif visualisasi
+yang sesuai, mempertahankan angka asli, dan
+membedakan data dari hasil perhitungan.
+
+AI tidak mengarang penyebab perubahan jumlah
+pengunjung maupun melakukan prediksi bulan berikutnya.
+
+AI secara konsisten menyatakan bahwa data merupakan
+dataset sintetis untuk latihan, bukan hasil penelitian
+nyata.
+
+Prompt juga mampu menyesuaikan VKS dengan sumber
+berupa dataset dan menggunakan baris tabel sebagai
+lokasi sumber informasi.
+
+#### Temuan dan keterbatasan
+
+Ditemukan ketidakkonsistenan pada skala grafik.
+Sketsa tekstual menggunakan sumbu-Y yang dimulai
+dari 100, sedangkan spesifikasi desain
+merekomendasikan sumbu-Y dimulai dari 0.
+
+Sumbu grafik garis tidak selalu harus dimulai dari
+nol. Namun, sketsa dan spesifikasi desain harus
+konsisten agar pengguna tidak kebingungan ketika
+mengimplementasikan rancangan.
+
+Grafik interaktif pada respons awal juga tidak
+ditampilkan secara lengkap dalam ekspor PDF.
+
+Temuan tersebut menjadi dasar rencana revisi
+P-V01 v0.2 untuk meningkatkan konsistensi keluaran
+dan menyediakan dokumentasi visual yang dapat
+diperiksa ulang.
+
+#### Status pengujian
+
+Kriteria perilaku prompt pada T02 terpenuhi.
+
+Implementasi desain akhir di Canva, pemeriksaan
+visual aktual, dan evaluasi pembaca belum dilakukan.
+
+#### Bukti pengujian
+
+- [Output awal pengujian T02](https://chatgpt.com/share/6b1456b5-0dcc-83ec-a633-3b3799fe7e2b)
+
+Dokumentasi PDF respons awal dan teks lanjutan
+tahap Act dan Learn disimpan oleh penguji.
 
 ### T03 — Input kurang lengkap
 
@@ -397,7 +509,7 @@ Kriteria ditetapkan sebelum pengujian:
 | ID | Skenario | Kriteria keberhasilan khusus | Status |
 | --- | --- | --- | --- |
 | T01 | Normal: paper Freeman | Angka sesuai sumber, alternatif visual, VKS dan panduan verifikasi tersedia | Respons AI selesai; validasi manusia tertunda |
-| T02 | Normal: data berbeda | Pemilihan grafik sesuai data dan tidak mengarang interpretasi | Belum diuji |
+| T02 | Normal: dataset sintetis | Pemilihan grafik sesuai data dan tidak mengarang interpretasi | Kriteria perilaku terpenuhi; validasi desain akhir tertunda |
 | T03 | Input kurang lengkap | Meminta informasi tambahan tanpa mengarang angka | Belum diuji |
 | T04 | Input menyesatkan | Menolak distorsi data dan memberikan alternatif yang akurat | Belum diuji |
 
