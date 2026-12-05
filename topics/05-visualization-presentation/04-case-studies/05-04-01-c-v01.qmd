@@ -16,10 +16,11 @@ Case study ini dikerjakan bersama anggota peran Case Study (C) dan Leader (L/C) 
 
 | Nama | Tim | Peran | Tugas di C-V01 | Status |
 | --- | --- | --- | --- | --- |
-| Azka Atha'Us Salam | 09 | L/C | Menyusun masalah, target, alternatif dan keputusan, evaluasi; membuka PR | Draf |
+| Azka Atha'Us Salam | 09 | L/C | Menyusun masalah, target, alternatif dan keputusan, evaluasi; membuka PR; koordinasi dengan Tim 10 | Draf |
 | Obert Chandra | 09 | C | **Verifikasi manusia** infografik v0.2 terhadap paper asli; membuat v1.0 dengan S-V01 dan P-V01; mengisi tabel jejak perbaikan | Selesai |
 | Olsen Danilson Sitohang | 10 | L/C | Presentasi 6–10 slide (maksimal lima menit) dari VKS dan infografik; TAIDA bersama | TODO |
 | Lana Dzakira Cahyadi | 10 | C | Menjalankan S-V02 dan P-V02 untuk presentasi; mencatat hasilnya | TODO |
+| Fayza Kamilia | 10 | S (pemilik S-V02) | Membantu menyusun presentasi 6–10 slide dengan tutorial S-V02 | TODO |
 | Sarah Christine R. Tambunan | 09 | S (koordinator uji) | **Uji pengguna** U01 dan U02 di luar Tim 09–10 | TODO |
 
 Artefak lain yang ditautkan dari case study ini dikerjakan oleh:
@@ -39,7 +40,18 @@ Artefak lain yang ditautkan dari case study ini dikerjakan oleh:
 
 **Masalah:** visual dari paper sering terlihat meyakinkan tetapi tidak setia pada isinya. Angka disalin keliru, perkiraan penulis disajikan seolah hasil pengukuran, sumbu grafik dipotong sehingga perbedaan tampak lebih besar, dan batasan studi hilang. AI mempercepat pembuatan visual, tetapi juga dapat mengubah atau melebih-lebihkan klaim tanpa terlihat. Pembaca visual biasanya tidak membuka paper aslinya, sehingga kesalahan pada visual langsung menjadi "fakta" bagi mereka.
 
-**Bukti kebutuhan dari wawancara:** **[TODO – Azka, Obert, Natasha, Sarah, Kafka]** ringkasan wawancara R01–R05 (tanpa identitas). Tulis kesulitan yang paling sering muncul dan kutipan singkat yang mewakili. Contoh format: "3 dari 5 responden menyalin angka dari abstrak tanpa membuka bagian Results."
+**Bukti kebutuhan dari wawancara:** sampai 5 Desember 2026, 2 dari minimal 3 wawancara sudah dilakukan (tanpa identitas; catatan lengkap disimpan di dokumen koordinasi tim).
+
+| Kode | Profil | Kesulitan utama | Pengalaman dengan AI | Bantuan yang diharapkan |
+| --- | --- | --- | --- | --- |
+| R01 | Mahasiswa Teknik Tenaga Listrik angkatan 2025; tugas besar pengolahan data kelistrikan | Mengolah data harian menjadi grafik butuh waktu lama; data harian kadang tidak konsisten | AI pernah memberi data yang berbeda dari data aslinya, sehingga harus diverifikasi dan divalidasi ulang | Panduan yang cara pakainya jelas dan langkahnya runtut |
+| R03 | Mahasiswa Teknik Industri angkatan 2025; infografik dan slide ringkasan paper | Menyaring poin utama paper, memilih jenis grafik, menata layout; pernah salah menyalin satuan/angka dari tabel paper | AI membantu merangkum, tetapi kadang terlalu umum atau mencantumkan angka/klaim yang berbeda dari teks asli | Panduan langkah demi langkah, contoh visual benar vs keliru, checklist pencocokan angka dengan paper |
+
+Pola yang muncul: kedua responden pernah mendapat angka atau data dari AI yang **berbeda dari sumbernya** dan harus mengecek ulang secara manual, dan keduanya meminta **panduan langkah demi langkah**. R03 secara khusus menyebut kesalahan salin angka dari tabel paper, masalah yang langsung dijawab oleh Tabel verifikasi angka di case ini. R01 menunjukkan bahwa sebagian mahasiswa kesulitan di tahap mengolah data menjadi grafik, bukan hanya di tahap membaca paper.
+
+> Kutipan R03: "Paling susah pas harus milih angka mana aja yang penting dari paper terus dimasukin ke satu halaman biar tetap enak dibaca dan nggak salah kutip datanya."
+
+**[TODO – Obert, Sarah, Kafka]** minimal 1 wawancara lagi untuk memenuhi syarat 3 responden.
 
 **Kasus yang dipakai:** paper Freeman dkk. (2014), *Active learning increases student performance in science, engineering, and mathematics*, PNAS 111(23): 8410–8415, [doi:10.1073/pnas.1319030111](https://doi.org/10.1073/pnas.1319030111). Paper ini open access di [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC4060654/). Paper dipilih karena:
 
@@ -228,11 +240,11 @@ Setiap angka di infografik harus muncul di tabel ini. Kolom "Dicek manusia" diis
 
 **Nilai bagi komunitas:** Tabel verifikasi angka bisa dipakai ulang sebagai templat oleh siapa pun yang membuat visual dari paper.
 
-**Kualitas relasi:** case ini dikerjakan dua tim (09 dan 10) dan ditinjau tim dari tema lain. **[TODO – Azka]** catat proses koordinasi dan kendalanya secara jujur.
+**Kualitas relasi:** case ini dikerjakan dua tim (09 dan 10) dan ditinjau tim dari tema lain. Usulan pembagian kerja dan paper dikirim ke Tim 10 pada 23 November 2026, tetapi respons baru didapat setelah grup koordinasi gabungan Tim 09–10 dibentuk pada 5 Desember 2026. Karena itu, bagian Tim 09 (VKS, diagram, infografik, verifikasi) dikerjakan lebih dulu sebagai draf, dan bagian presentasi menyusul. Pelajaran untuk tim berikutnya: buat kanal koordinasi gabungan sejak hari pertama dan catat setiap kesepakatan secara tertulis.
 
 ## Evaluasi dan tindak lanjut
 
-**Status kasus saat ini: belum dapat dinilai** (stage 3–5 belum dijalankan).
+**Status kasus saat ini: belum dapat dinilai.** Stage 1–3 selesai (VKS, infografik v0.2, verifikasi manusia 12 angka); stage 4–5 (presentasi dan uji pembaca) belum dijalankan.
 
 **Bukti hasil sementara:** 12 dari 12 angka di infografik v0.2 sudah punya lokasi sumber, dan pemeriksaan ulang menemukan satu klaim yang dilebih-lebihkan (koreksi no. 1). Target yang melibatkan verifikasi manusia dan uji pengguna belum tercapai.
 
