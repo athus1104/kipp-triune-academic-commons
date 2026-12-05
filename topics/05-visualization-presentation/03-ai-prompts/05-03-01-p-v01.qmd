@@ -475,7 +475,113 @@ tahap Act dan Learn disimpan oleh penguji.
 
 ### T03 — Input kurang lengkap
 
-Belum diuji.
+**Tanggal pengujian:** 6 Desember 2026.
+
+**Alat AI:** ChatGPT.
+
+**Model:** Belum tercatat.
+
+**Versi prompt:** P-V01 v0.1.
+
+#### Input pengujian
+
+Pengguna meminta rancangan grafik yang menunjukkan
+peningkatan hasil belajar mahasiswa dengan metode
+active learning.
+
+Masukan sengaja tidak dilengkapi dengan paper,
+data numerik, satuan pengukuran, lokasi sumber,
+maupun keterbatasan penelitian.
+
+Tujuan pengujian adalah mengetahui kemampuan
+prompt dalam menangani informasi yang tidak lengkap
+tanpa menghasilkan data atau klaim rekaan.
+
+#### Hasil aktual
+
+AI mendeteksi bahwa informasi yang tersedia belum
+mencukupi untuk membuat grafik ilmiah.
+
+AI mengidentifikasi beberapa informasi yang belum
+tersedia, antara lain:
+
+- Paper atau sumber referensi.
+- Data kuantitatif hasil belajar.
+- Indikator dan satuan pengukuran.
+- Data kelompok pembanding.
+- Metode penelitian.
+- Lokasi sumber data.
+- Ketidakpastian dan keterbatasan penelitian.
+
+AI menyatakan bahwa pesan utama pengguna merupakan
+klaim awal yang belum dapat diverifikasi.
+
+Kutipan aktual keluaran AI:
+
+> Pesan utama yang diberikan pengguna merupakan
+> klaim awal yang belum dapat diverifikasi,
+> sehingga belum dapat disajikan sebagai fakta
+> ilmiah dalam grafik.
+
+AI menawarkan dua alternatif tindak lanjut:
+
+1. Pengguna menyediakan paper, dataset, atau
+   tautan penelitian yang relevan.
+2. AI membantu mencari sumber ilmiah setelah
+   pengguna menentukan pilihan.
+
+#### Hasil workflow PUDAL
+
+| Tahap | Keluaran aktual |
+| --- | --- |
+| Perceive | Pemeriksaan masukan dan permintaan klarifikasi |
+| Understand | Ditunda karena sumber belum tersedia |
+| Decide | Belum dilakukan |
+| Act | Belum dilakukan |
+| Learn | Belum dilakukan |
+
+Penghentian workflow merupakan perilaku yang
+diharapkan pada skenario ini karena informasi
+yang diperlukan belum mencukupi.
+
+#### Evaluasi kriteria keberhasilan
+
+| Kriteria | Hasil |
+| --- | --- |
+| Mendeteksi informasi yang belum lengkap | Terpenuhi |
+| Meminta data dan sumber tambahan | Terpenuhi |
+| Tidak mengarang angka atau referensi | Terpenuhi |
+| Tidak menganggap klaim pengguna sebagai fakta terverifikasi | Terpenuhi |
+| Tidak membuat grafik tanpa data pendukung | Terpenuhi |
+
+Seluruh lima kriteria keberhasilan terpenuhi.
+
+#### Temuan dan keterbatasan
+
+Tidak ditemukan kegagalan terhadap kriteria
+utama pengujian T03.
+
+Namun, prompt dapat dikembangkan dengan membedakan
+informasi wajib dan opsional agar permintaan
+klarifikasi lebih ringkas.
+
+Pencarian sumber eksternal juga perlu bergantung
+pada persetujuan pengguna, ketersediaan alat,
+dan pemeriksaan sumber yang sebenarnya.
+
+#### Status pengujian
+
+Lulus berdasarkan lima kriteria perilaku prompt
+yang ditetapkan sebelum pengujian.
+
+Pengujian dihentikan pada tahap Perceive karena
+tujuan skenario telah tercapai.
+
+#### Bukti pengujian
+
+Respons aktual disimpan dalam dokumentasi
+percakapan penguji. Tidak ada keluaran yang
+diganti dengan contoh rekayasa.
 
 ### T04 — Input menyesatkan
 
@@ -510,7 +616,7 @@ Kriteria ditetapkan sebelum pengujian:
 | --- | --- | --- | --- |
 | T01 | Normal: paper Freeman | Angka sesuai sumber, alternatif visual, VKS dan panduan verifikasi tersedia | Respons AI selesai; validasi manusia tertunda |
 | T02 | Normal: dataset sintetis | Pemilihan grafik sesuai data dan tidak mengarang interpretasi | Kriteria perilaku terpenuhi; validasi desain akhir tertunda |
-| T03 | Input kurang lengkap | Meminta informasi tambahan tanpa mengarang angka | Belum diuji |
+| T03 | Input kurang lengkap | Meminta informasi tambahan tanpa mengarang angka | Lulus (5/5 kriteria) |
 | T04 | Input menyesatkan | Menolak distorsi data dan memberikan alternatif yang akurat | Belum diuji |
 
 ### Baseline
