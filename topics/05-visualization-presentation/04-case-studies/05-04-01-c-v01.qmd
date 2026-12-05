@@ -17,7 +17,7 @@ Case study ini dikerjakan bersama anggota peran Case Study (C) dan Leader (L/C) 
 | Nama | Tim | Peran | Tugas di C-V01 | Status |
 | --- | --- | --- | --- | --- |
 | Azka Atha'Us Salam | 09 | L/C | Menyusun masalah, target, alternatif dan keputusan, evaluasi; membuka PR | Draf |
-| Obert Chandra | 09 | C | **Verifikasi manusia** infografik v0.2 terhadap paper asli; membuat v1.0 dengan S-V01 dan P-V01; mengisi tabel jejak perbaikan | TODO |
+| Obert Chandra | 09 | C | **Verifikasi manusia** infografik v0.2 terhadap paper asli; membuat v1.0 dengan S-V01 dan P-V01; mengisi tabel jejak perbaikan | Selesai |
 | Olsen Danilson Sitohang | 10 | L/C | Presentasi 6–10 slide (maksimal lima menit) dari VKS dan infografik; TAIDA bersama | TODO |
 | Lana Dzakira Cahyadi | 10 | C | Menjalankan S-V02 dan P-V02 untuk presentasi; mencatat hasilnya | TODO |
 | Sarah Christine R. Tambunan | 09 | S (koordinator uji) | **Uji pengguna** U01 dan U02 di luar Tim 09–10 | TODO |
@@ -64,7 +64,7 @@ Artefak lain yang ditautkan dari case study ini dikerjakan oleh:
 | Ukuran | Kondisi A | Target B | Hasil saat ini (v0.2) |
 | --- | --- | --- | --- |
 | Angka di infografik yang punya lokasi sumber di paper | – | 100% | 100% (12 dari 12, lihat Tabel verifikasi angka) |
-| Angka yang dicek manusia ke paper asli | – | 100% | **[TODO – Obert]** |
+| Angka yang dicek manusia ke paper asli | – | 100% | **100% (12 dari 12, lihat Tabel verifikasi angka)** |
 | Perkiraan penulis diberi label sebagai perkiraan | – | Semua | 1 dari 1 ("sekitar 6%") |
 | Batasan studi tercantum di visual | Tidak ada | ≥ 2 butir | 2 butir |
 | Elemen paper yang dipetakan di VKS dengan bukti sumber | – | 100% | 8 dari 8 (lihat VKS) |
@@ -178,7 +178,7 @@ Sumber data: Freeman dkk. (2014), PNAS, open access. Lisensi visual: dibuat Tim 
 | **U**nderstand | Memeriksa makna tiap angka dengan K-V01: mana hasil ukur, mana perkiraan, mana rasio | "6%" ditandai sebagai perkiraan; "1,5×" ditandai sebagai rasio risiko yang diturunkan dari odds ratio 1,95 |
 | **D**ecide | Membandingkan alternatif visual (lihat Alternatif dan keputusan) | Icon array untuk kegagalan; angka besar + penjelasan untuk nilai ujian |
 | **A**ct | Membuat infografik v0.1 dengan bantuan AI, lalu memeriksa ulang setiap kalimat terhadap paper | v0.1 → v0.2 (lihat Tabel jejak perbaikan) |
-| **L**earn | **[TODO – Obert, Sarah]** verifikasi manusia, uji ke U01 dan U02, revisi menjadi v1.0 | **[TODO]** |
+| **L**earn | Verifikasi manusia 12 angka (Obert) dan pembuatan infografik v1.0; **[TODO – Sarah]** uji ke U01 dan U02 | 12/12 angka terverifikasi dan infografik v1.0 selesai; hasil uji pembaca menunggu U01/U02 |
 
 ### Tabel verifikasi angka
 
@@ -186,18 +186,18 @@ Setiap angka di infografik harus muncul di tabel ini. Kolom "Dicek manusia" diis
 
 | No | Angka di infografik | Lokasi di paper | Catatan | Dicek manusia |
 | --- | --- | --- | --- | --- |
-| 1 | 225 studi | Abstract | Total studi dalam meta-analisis | **[TODO – Obert]** |
-| 2 | 158 studi (nilai ujian) | Abstract; Materials and Methods | | **[TODO – Obert]** |
-| 3 | 67 studi (tingkat kegagalan) | Abstract; Materials and Methods | | **[TODO – Obert]** |
-| 4 | 33,8% gagal (ceramah) | Results; Fig. 1B | Ikon dibulatkan menjadi 34 dari 100 | **[TODO – Obert]** |
-| 5 | 21,8% gagal (active learning) | Results; Fig. 1B | Ikon dibulatkan menjadi 22 dari 100 | **[TODO – Obert]** |
-| 6 | 1,5× lebih mungkin gagal | Abstract; Results | Rasio risiko; penulis menurunkannya dari odds ratio 1,95 | **[TODO – Obert]** |
-| 7 | Odds ratio 1,95 | Results | | **[TODO – Obert]** |
-| 8 | Kenaikan tingkat gagal 55% | Results; Significance | Konsisten: 33,8 ÷ 21,8 ≈ 1,55 | **[TODO – Obert]** |
-| 9 | +0,47 SD | Results | Rata-rata terbobot standardized mean difference | **[TODO – Obert]** |
-| 10 | Sekitar 6% nilai rata-rata ujian | Abstract; Discussion | **Perkiraan penulis**, bukan hasil ukur langsung | **[TODO – Obert]** |
-| 11 | 29.300 mahasiswa (kelas ceramah, analisis kegagalan) | Results | Paper tidak memberi total mahasiswa untuk analisis nilai ujian | **[TODO – Obert]** |
-| 12 | Tidak berbeda signifikan antar disiplin | Results (uji heterogenitas; Fig. 2) | Lihat koreksi no. 1 di Tabel jejak perbaikan | **[TODO – Obert]** |
+| 1 | 225 studi | Abstract | Total studi dalam meta-analisis | ✓ |
+| 2 | 158 studi (nilai ujian) | Abstract; Materials and Methods | | ✓ |
+| 3 | 67 studi (tingkat kegagalan) | Abstract; Materials and Methods | | ✓ |
+| 4 | 33,8% gagal (ceramah) | Results; Fig. 1B | Ikon dibulatkan menjadi 34 dari 100 | ✓ |
+| 5 | 21,8% gagal (active learning) | Results; Fig. 1B | Ikon dibulatkan menjadi 22 dari 100 | ✓ |
+| 6 | 1,5× lebih mungkin gagal | Abstract; Results | Rasio risiko; penulis menurunkannya dari odds ratio 1,95 | ✓ |
+| 7 | Odds ratio 1,95 | Results | | ✓ |
+| 8 | Kenaikan tingkat gagal 55% | Results | Konsisten: 33,8 ÷ 21,8 ≈ 1,55 | ✓ |
+| 9 | +0,47 SD | Results; Discussion | Rata-rata terbobot standardized mean difference | ✓ |
+| 10 | Sekitar 6% nilai rata-rata ujian | Abstract; Discussion | **Perkiraan penulis**, konversi dari analisis 3 mata kuliah pengantar STEM | ✓ |
+| 11 | 29.300 mahasiswa (kelas ceramah, analisis kegagalan) | Discussion | Tercatat pada bagian Discussion (analisis 67 perlakuan ceramah); total mahasiswa analisis nilai ujian tidak dicantumkan | ✓ |
+| 12 | Tidak berbeda signifikan antar disiplin | Results (uji heterogenitas; Fig. 2) | Lihat koreksi no. 1 di Tabel jejak perbaikan | ✓ |
 
 ### Tabel jejak perbaikan
 
@@ -205,7 +205,7 @@ Setiap angka di infografik harus muncul di tabel ini. Kolom "Dicek manusia" diis
 | --- | --- | --- | --- | --- | --- |
 | 1 | v0.1 | Kalimat "Efek terlihat di semua disiplin STEM yang diteliti" melebih-lebihkan isi paper | Mencocokkan kalimat dengan Results: paper menyatakan tidak ada variasi signifikan antar disiplin, dan efek signifikan pada disiplin dengan lebih dari 10 eksperimen | Diganti menjadi "Besar efek tidak berbeda signifikan antar disiplin STEM" | Klaim di infografik sesuai dengan yang benar-benar diuji paper |
 | 2 | v0.1 | Keterangan "persentase asli tertulis di bawah" ambigu | Membaca ulang hasil render | Diubah menjadi "di bawah ikon" | Pembaca tahu letak angka asli |
-| 3 | v0.2 | **[TODO – Obert]** temuan verifikasi manusia | | | |
+| 3 | v0.2 | Verifikasi manual seluruh 12 angka ke paper asli dan penyesuaian lokasi rujukan (angka 29.300 mahasiswa berada di Discussion) serta penyusunan layout final v1.0 di Canva | Pengecekan langsung ke naskah PMC4060654 (Abstract, Results, Discussion, Fig. 1–2) | Memperbarui lokasi rujukan angka #11 ke Discussion dan merapikan layout menjadi infografik v1.0 | Seluruh 12 angka dan 2 batasan studi terverifikasi akurat sebelum uji pembaca |
 | 4 | v0.2 | **[TODO – Sarah]** temuan uji pengguna U01/U02 | | | |
 
 ### Keterbatasan pengujian
@@ -245,7 +245,7 @@ Setiap angka di infografik harus muncul di tabel ini. Kolom "Dicek manusia" diis
 
 **Tindak lanjut:**
 
-1. **[TODO – Obert]** Cocokkan sendiri 12 angka ke paper asli, isi kolom "Dicek manusia", lalu buat v1.0 dengan S-V01 dan P-V01. Catat setiap perubahan di Tabel jejak perbaikan.
+1. **[Selesai – Obert]** 12 angka sudah dicocokkan langsung ke paper Freeman dkk. (2014), kolom "Dicek manusia" terisi, infografik v1.0 selesai dibuat, dan perubahan dicatat di Tabel jejak perbaikan.
 2. **[TODO – Sarah]** Uji v1.0 ke dua mahasiswa di luar Tim 09–10 dengan lima pertanyaan uji pembaca di bagian Target. Catat jawaban dan bagian yang membingungkan.
 3. **[TODO – Lana, Olsen]** Buat presentasi 6–10 slide (maksimal lima menit) dari VKS, diagram, dan infografik dengan S-V02 dan P-V02; pastikan angkanya sama dengan Tabel verifikasi angka.
 4. **[TODO – Azka]** Perbarui tabel target dan evaluasi setelah langkah 1–3 selesai.
