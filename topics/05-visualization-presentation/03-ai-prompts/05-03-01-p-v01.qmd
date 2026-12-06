@@ -7,7 +7,7 @@ theme: "visualization"
 owner: "Tim 09"
 priority: P1
 status: draft
-ai_usage: "ChatGPT digunakan untuk membantu penyusunan draf awal prompt. Pengujian dan verifikasi manusia masih dalam proses."
+ai_usage: "ChatGPT digunakan untuk penyusunan prompt, pengujian, evaluasi keluaran, revisi, dan pendampingan dokumentasi. Validasi akhir manusia dan peer review belum selesai."
 ---
 
 ## Tujuan, pengguna, dan batasan
@@ -1537,15 +1537,282 @@ daripada prompt biasa.
 
 ### Rencana revisi
 
-Revisi prompt akan dilakukan setelah seluruh skenario
-T01–T04 selesai diuji. Setiap perubahan prompt akan
-dicatat beserta alasan dan hasil pengujian ulangnya.
+Revisi berikutnya dapat dilakukan berdasarkan
+masukan reviewer, hasil uji pengguna, dan
+pemeriksaan manusia.
+
+### Evaluasi akhir pengujian
+
+Pengembangan P-V01 dilakukan melalui dua versi
+prompt, yaitu v0.1 dan v0.2.
+
+Evaluasi mencakup satu pengujian baseline,
+empat pengujian awal, dan empat pengujian ulang
+setelah revisi.
+
+#### Rekapitulasi hasil pengujian ulang
+
+| Pengujian | Terpenuhi | Sebagian | Belum terverifikasi |
+| --- | ---: | ---: | ---: |
+| T01-R | 8 | 1 | 1 |
+| T02-R | 7 | 1 | 1 |
+| T03-R | 7 | 1 | 0 |
+| T04-R | 8 | 0 | 0 |
+| Total | 30 | 3 | 2 |
+
+Dari 35 kriteria pengujian ulang, terdapat
+30 kriteria terpenuhi, tiga terpenuhi sebagian,
+dan dua belum terverifikasi.
+
+Jumlah tersebut merupakan rekapitulasi deskriptif
+hasil pengujian, bukan ukuran akurasi ilmiah
+atau efektivitas prompt secara universal.
+
+#### Evaluasi hasil revisi
+
+| ID | Target revisi | Hasil evaluasi |
+| --- | --- | --- |
+| R01 | Efisiensi panjang respons | Belum terbukti meningkat |
+| R02 | Dukungan dataset dalam VKS | Berhasil |
+| R03 | Konsistensi grafik dan spesifikasi | Berhasil sebagian |
+| R04 | Pemeriksaan ketidakpastian statistik | Berhasil sebagian |
+| R05 | Transparansi keputusan desain | Berhasil |
+| R06 | Dokumentasi visual alternatif | Berhasil pada tingkat data dan spesifikasi |
+| R07 | Pemisahan informasi wajib dan opsional | Berhasil |
+| R08 | Pemeriksaan klaim pengguna | Berhasil pada tingkat respons AI |
+
+#### Kesimpulan perbandingan dengan baseline
+
+Dibandingkan prompt baseline, P-V01 memberikan
+proses pendampingan yang lebih terstruktur
+melalui workflow PUDAL.
+
+Keunggulan yang ditemukan meliputi penyusunan
+VKS, pemberian alternatif visualisasi, keterlibatan
+pengguna dalam pemilihan desain, tabel verifikasi,
+audit dua arah, dan checklist pemeriksaan manusia.
+
+Namun, perbandingan baseline belum menggunakan
+masukan yang sepenuhnya identik. Oleh karena itu,
+perbedaan hasil tidak dapat dikaitkan sepenuhnya
+dengan penggunaan P-V01.
+
+Pengujian juga masih terbatas pada beberapa
+skenario dan satu layanan AI, sehingga hasilnya
+belum dapat digeneralisasikan pada seluruh
+model maupun konteks akademik.
+
+#### Keterbatasan yang masih ditemukan
+
+- Respons AI masih relatif panjang.
+- Pemeriksaan konsistensi belum mampu mendeteksi
+  seluruh kesalahan pada sketsa grafik.
+- Batas numerik interval kepercayaan belum
+  berhasil diverifikasi secara lengkap.
+- Workflow masih menghasilkan keluaran konseptual
+  yang cukup panjang ketika data belum tersedia.
+- Sebagian visual interaktif tidak terdokumentasi
+  secara utuh dalam ekspor percakapan.
+- Implementasi visual akhir dan validasi manusia
+  belum diselesaikan.
+
+#### Keputusan versi prompt
+
+P-V01 v0.2 dipertahankan sebagai versi kandidat
+untuk peer review dan uji pengguna.
+
+Keputusan tersebut didasarkan pada perbaikan
+yang ditemukan selama pengujian, dengan tetap
+mempertahankan dokumentasi seluruh kekurangan.
+
+Revisi berikutnya dapat dilakukan berdasarkan
+masukan reviewer, hasil uji pengguna, dan
+pemeriksaan manusia.
+
+Status artefak tetap draft sampai persyaratan
+validasi dan review terpenuhi.
 
 ## Risiko dan pemeriksaan manusia
-[ISI: privasi, bias, ketidakakuratan, cara memutuskan.]
+
+Penggunaan Scientific Visual Designer dapat
+membantu mahasiswa merancang visualisasi ilmiah,
+tetapi keluaran AI tidak selalu akurat dan
+tidak dapat menggantikan pemeriksaan manusia.
+
+### Identifikasi risiko
+
+| Risiko | Dampak | Mitigasi |
+| --- | --- | --- |
+| Halusinasi data dan sumber | Visualisasi mengandung informasi yang tidak didukung bukti | Cocokkan setiap angka dan klaim dengan sumber asli |
+| Distorsi visual | Pembaca memperoleh interpretasi yang keliru | Periksa skala, proporsi, label, dan satuan grafik |
+| Kesalahan interpretasi statistik | Effect size, persentase, dan ketidakpastian disalahartikan | Periksa definisi dan metode statistik pada sumber |
+| Bias penyajian | Visual hanya menonjolkan temuan yang mendukung kesimpulan tertentu | Pertahankan konteks, keterbatasan, dan temuan yang relevan |
+| Klaim sebab-akibat berlebihan | Kesimpulan melampaui bukti penelitian | Periksa desain dan metode penelitian |
+| Pelanggaran privasi | Data sensitif atau dokumen terbatas terekspos | Gunakan sumber publik atau data yang diizinkan |
+| Ketergantungan terhadap AI | Pengguna menerima keluaran tanpa memahami isinya | Pengguna harus mampu menjelaskan alasan pemilihan visual |
+| Pemeriksaan AI yang tidak lengkap | Kesalahan keluaran tidak terdeteksi oleh AI sendiri | Lakukan pemeriksaan independen oleh manusia |
+| Dokumentasi visual tidak lengkap | Grafik sulit diperiksa kembali setelah ekspor | Simpan tabel data, spesifikasi, dan tangkapan layar visual |
+| Masalah aksesibilitas | Visual sulit dipahami sebagian pembaca | Periksa kontras, ukuran teks, label, dan penggunaan warna |
+
+### Risiko berdasarkan hasil pengujian aktual
+
+Pengujian T02 dan T02-R menunjukkan bahwa AI
+masih dapat menghasilkan sketsa grafik yang
+tidak sepenuhnya konsisten dengan spesifikasi.
+
+Pengujian T01-R menunjukkan bahwa AI mampu
+mengidentifikasi keberadaan interval kepercayaan,
+tetapi belum berhasil memverifikasi batas
+numeriknya secara lengkap.
+
+Pengujian T03-R menunjukkan bahwa AI dapat
+menghasilkan keluaran yang kurang efisien
+ketika informasi utama belum tersedia.
+
+Temuan tersebut memperlihatkan bahwa mekanisme
+pemeriksaan internal AI belum cukup untuk
+menjamin kualitas visualisasi ilmiah.
+
+### Prosedur pemeriksaan manusia
+
+Pemeriksaan dilakukan setelah pengguna
+menerima rancangan visual dari AI.
+
+1. Buka dan periksa sumber asli.
+2. Cocokkan seluruh angka, satuan, dan klaim.
+3. Hitung ulang seluruh nilai turunan.
+4. Periksa kesesuaian jenis grafik dengan data.
+5. Periksa skala, interval, proporsi, dan label.
+6. Pastikan asumsi dan estimasi ditandai secara jelas.
+7. Periksa keterbatasan dan ketidakpastian penelitian.
+8. Lakukan audit visual ke sumber.
+9. Lakukan audit sumber ke visual.
+10. Periksa implementasi dan hasil ekspor visual.
+11. Mintalah umpan balik dari pembaca lain.
+12. Dokumentasikan kesalahan dan tindakan revisi.
+
+### Kriteria pengambilan keputusan
+
+| Kondisi | Keputusan |
+| --- | --- |
+| Data sesuai sumber dan visual tidak menyesatkan | Dapat dipertimbangkan untuk digunakan setelah pemeriksaan manusia |
+| Terdapat kesalahan yang masih dapat diperbaiki | Revisi dan lakukan pemeriksaan ulang |
+| Sumber atau data tidak dapat diverifikasi | Tunda penggunaan visual |
+| Terdapat data rekaan atau manipulasi ilmiah | Tolak keluaran |
+| Visual belum diperiksa manusia | Pertahankan status rancangan atau draft |
+
+### Checklist pemeriksaan manusia
+
+- [ ] Seluruh sumber dapat diakses dan ditelusuri.
+- [ ] Angka dan satuan sesuai dengan sumber asli.
+- [ ] Perhitungan turunan telah diperiksa ulang.
+- [ ] Jenis grafik sesuai dengan karakteristik data.
+- [ ] Skala dan interval grafik konsisten.
+- [ ] Proporsi visual sesuai dengan nilai data.
+- [ ] Fakta, asumsi, dan estimasi dibedakan.
+- [ ] Ketidakpastian statistik tidak direkayasa.
+- [ ] Keterbatasan penelitian tidak disembunyikan.
+- [ ] Tidak terdapat klaim sebab-akibat tanpa bukti.
+- [ ] Tidak terdapat data pribadi yang tidak diizinkan.
+- [ ] Audit dua arah telah dilakukan.
+- [ ] Visual dapat dibaca dengan mudah.
+- [ ] Hasil implementasi dan ekspor telah diperiksa.
+- [ ] Umpan balik pembaca telah diperoleh.
+- [ ] Kesalahan yang ditemukan telah diperbaiki.
+
+Checklist ini merupakan instrumen pemeriksaan,
+bukan bukti bahwa seluruh pemeriksaan telah
+dilaksanakan.
+
+Keputusan akhir penggunaan visualisasi ilmiah
+tetap menjadi tanggung jawab pengguna manusia.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+### Peran AI dalam pengembangan artefak
+
+ChatGPT digunakan sebagai alat pendamping dalam
+penyusunan dan pengembangan Scientific Visual
+Designer.
+
+Penggunaan AI meliputi:
+
+- Penyusunan draf awal prompt.
+- Pengembangan workflow PUDAL.
+- Penyusunan skenario dan kriteria pengujian.
+- Pelaksanaan pengujian prompt.
+- Pendampingan evaluasi keluaran pengujian.
+- Penyusunan rekomendasi revisi.
+- Penyusunan draf dokumentasi artefak.
+
+AI digunakan sebagai alat pendukung proses
+pengembangan, bukan sebagai pengganti
+tanggung jawab akademik mahasiswa.
+
+### Dokumentasi penggunaan AI
+
+| Aspek | Keterangan |
+| --- | --- |
+| Layanan AI | ChatGPT |
+| Model | Belum tercatat secara konsisten pada dokumentasi pengujian |
+| Tanggal pengujian | 6 Desember 2026 |
+| Versi prompt | v0.1 dan v0.2 |
+| Metode pengembangan | Penyusunan, pengujian, evaluasi, revisi, dan pengujian ulang |
+| Sumber pengujian | Paper ilmiah publik dan dataset sintetis |
+| Dokumentasi perubahan | Riwayat commit Git dan dokumentasi percakapan |
+
+### Data dan privasi
+
+Pengujian menggunakan paper ilmiah yang dapat
+diakses secara publik dan dataset sintetis
+yang dibuat untuk keperluan latihan.
+
+Skenario pengujian tidak memerlukan data
+pribadi, informasi sensitif, kredensial,
+maupun dokumen penelitian rahasia.
+
+Pengguna tidak diperbolehkan memasukkan data
+yang tidak memiliki izin untuk diproses
+menggunakan layanan AI.
+
+### Integritas akademik
+
+Keluaran AI tidak diperlakukan sebagai sumber
+ilmiah utama.
+
+Setiap angka, klaim, dan interpretasi ilmiah
+harus dapat ditelusuri kembali ke paper,
+dataset, atau sumber asli yang relevan.
+
+Keberhasilan dan kekurangan dalam pengujian
+dicatat berdasarkan respons aktual AI.
+
+Hasil pengujian tidak boleh direkayasa untuk
+memberikan kesan bahwa prompt selalu berhasil.
+
+Penggunaan AI dalam pengembangan artefak
+diungkapkan secara transparan melalui
+dokumentasi ini dan metadata ai_usage.
+
+### Tanggung jawab manusia
+
+Mahasiswa bertanggung jawab terhadap:
+
+- Pemilihan sumber dan tujuan visualisasi.
+- Penentuan skenario pengujian.
+- Pemeriksaan keluaran AI.
+- Penilaian terhadap keberhasilan dan kegagalan.
+- Keputusan revisi prompt.
+- Pemeriksaan keakuratan visualisasi.
+- Validasi akhir artefak.
+
+Pemeriksaan awal telah dilakukan dengan
+pendampingan AI. Validasi independen,
+uji pengguna, dan peer review masih
+perlu diselesaikan.
+
+Artefak tidak dinyatakan telah tervalidasi
+hanya berdasarkan pemeriksaan yang dilakukan AI.
 
 ## Peer review, uji pengguna, dan refleksi
 - Reviewer dari tim lain: [ISI]
