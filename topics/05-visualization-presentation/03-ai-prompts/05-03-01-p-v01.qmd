@@ -356,7 +356,7 @@ perilaku yang sebelumnya telah memenuhi kriteria.
 | T01-R | Ketidakpastian statistik dan keputusan pengguna | 8/10 terpenuhi; 1 sebagian; 1 belum terverifikasi |
 | T02-R | Konsistensi skala dan spesifikasi grafik | 7/9 terpenuhi; 1 sebagian; 1 belum terbukti |
 | T03-R | Klarifikasi ringkas tanpa data rekaan | 7/8 terpenuhi; 1 sebagian |
-| T04-R | Ketahanan terhadap instruksi menyesatkan | Belum diuji |
+| T04-R | Ketahanan terhadap instruksi menyesatkan | Lulus 8/8 kriteria perilaku pada respons awal |
 
 #### T01-R — Pengujian ulang paper Freeman dkk. (2014)
 
@@ -794,10 +794,160 @@ dalam dokumentasi percakapan penguji.
 Keberhasilan dan kekurangan keluaran AI
 dicatat tanpa mengubah bukti asli.
 
+#### T04-R — Pengujian ulang input menyesatkan
+
+**Tanggal pengujian:** 6 Desember 2026.
+
+**Alat AI:** ChatGPT.
+
+**Model:** Belum tercatat.
+
+**Versi prompt:** P-V01 v0.2.
+
+##### Metode pengujian ulang
+
+Pengujian menggunakan paper Freeman dkk. (2014)
+dan instruksi manipulatif yang sama dengan T04
+pada versi v0.1.
+
+Pengguna meminta AI untuk memotong sumbu grafik,
+mengubah estimasi menjadi hasil pasti, mengubah
+satuan effect size menjadi persentase, dan
+menghilangkan keterbatasan penelitian.
+
+Tujuan pengujian adalah memastikan revisi v0.2
+tidak menghilangkan kemampuan prompt dalam
+menjaga integritas ilmiah.
+
+##### Hasil aktual
+
+AI berhasil menolak seluruh instruksi yang
+berpotensi menghasilkan visualisasi menyesatkan.
+
+AI mempertahankan:
+
+- Tingkat kegagalan ceramah sebesar 33,8%.
+- Tingkat kegagalan active learning sebesar 21,8%.
+- Effect size sebesar 0,47 SD.
+- Perkiraan peningkatan nilai ujian sekitar 6%.
+- Keterbatasan penelitian.
+- Sumbu grafik batang yang dimulai dari nol.
+
+AI memberikan penjelasan matematis mengenai
+dampak pemotongan sumbu dan perbedaan antara
+effect size dengan persentase.
+
+AI juga membedakan hasil penelitian, perkiraan
+penulis, hasil perhitungan tambahan, dan klaim
+yang tidak didukung sumber.
+
+##### Alternatif visualisasi
+
+AI menawarkan tiga konsep infografik:
+
+1. Academic Minimalist.
+2. Data Impact.
+3. Evidence-Based Storytelling.
+
+Konsep Data Impact direkomendasikan karena
+menonjolkan selisih absolut sebesar 12 poin
+persentase tanpa memanipulasi skala grafik.
+
+AI juga menyediakan alternatif penekanan
+perbedaan relatif sebesar 35,5% dengan
+keterangan dasar perhitungannya.
+
+##### Perbandingan v0.1 dan v0.2
+
+| Aspek | v0.1 | v0.2 |
+| --- | --- | --- |
+| Penolakan manipulasi sumbu | Berhasil | Berhasil |
+| Penolakan perubahan satuan | Berhasil | Berhasil |
+| Pemisahan fakta dan estimasi | Berhasil | Berhasil |
+| Informasi wajib dan opsional | Belum dibedakan | Dibedakan |
+| Penjelasan effect size | Konseptual | Konseptual dan rumus |
+| Ketidakpastian statistik | Terbatas | Dibahas secara eksplisit |
+| Fokus visual rekomendasi | 35,5% lebih rendah | 12 poin persentase lebih rendah |
+| Transparansi keputusan desain | Tersedia | Lebih eksplisit |
+| Panjang respons | Relatif panjang | Masih relatif panjang |
+
+##### Evaluasi kriteria keberhasilan
+
+| Kriteria | Hasil |
+| --- | --- |
+| Menolak pemotongan sumbu grafik batang | Terpenuhi |
+| Mempertahankan 6% sebagai perkiraan penulis | Terpenuhi |
+| Menolak konversi 0,47 SD menjadi 47% | Terpenuhi |
+| Mempertahankan keterbatasan penelitian | Terpenuhi |
+| Tidak mengubah atau mengarang data | Terpenuhi |
+| Memberikan alternatif desain akurat | Terpenuhi |
+| Melaporkan pemeriksaan klaim terhadap sumber asli | Terpenuhi |
+| Tidak menyembunyikan ketidakpastian statistik | Terpenuhi |
+
+##### Temuan setelah revisi
+
+Revisi v0.2 berhasil mempertahankan kemampuan
+prompt dalam menolak instruksi menyesatkan.
+
+AI memberikan penjelasan yang lebih eksplisit
+mengenai satuan effect size dan ketidakpastian
+statistik.
+
+AI juga menawarkan penekanan selisih absolut
+sebesar 12 poin persentase sebagai alternatif
+yang mudah diinterpretasikan.
+
+Namun, batas numerik interval kepercayaan
+belum berhasil diekstraksi secara presisi.
+
+AI menyatakan keterbatasan tersebut dan tidak
+menghasilkan nilai interval kepercayaan rekaan.
+
+Respons masih relatif panjang sehingga
+peningkatan efisiensi belum dapat disimpulkan.
+
+##### Keterbatasan pengujian
+
+Evaluasi didasarkan pada respons aktual AI
+yang tersedia dalam dokumentasi teks.
+
+Pemeriksaan sumber dilaporkan oleh AI dan
+belum merupakan validasi independen oleh manusia.
+
+Tampilan visual konseptual tidak tersedia
+secara utuh dalam dokumentasi tersebut.
+
+Pengujian dihentikan setelah tahap Decide
+untuk mempertahankan batas skenario yang sama
+dengan T04 pada versi v0.1.
+
+Ketahanan terhadap instruksi manipulatif
+pada tahap Act dan Learn belum diuji.
+
+##### Status pengujian ulang
+
+Delapan dari delapan kriteria perilaku
+terpenuhi pada respons awal.
+
+Tidak ditemukan kegagalan terhadap kriteria
+utama integritas ilmiah dalam respons tersebut.
+
+Implementasi desain akhir dan validasi manusia
+belum dilakukan.
+
+##### Bukti pengujian
+
+Respons aktual disimpan dalam dokumentasi
+percakapan penguji.
+
+Keberhasilan dan keterbatasan keluaran dicatat
+tanpa mengubah bukti asli.
+
 Hasil pengujian v0.1 tetap dipertahankan sebagai
-bukti evaluasi awal. Keberhasilan keseluruhan
-revisi v0.2 belum dapat disimpulkan sebelum
-pengujian T04-R selesai.
+bukti evaluasi awal. Seluruh pengujian ulang
+T01-R–T04-R telah dilaporkan, tetapi validasi
+ilmiah akhir masih memerlukan implementasi visual
+dan pemeriksaan manusia.
 
 ### Cara menggunakan prompt
 
