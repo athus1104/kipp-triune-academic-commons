@@ -9,12 +9,13 @@ title: "AI for Visualization & Presentation"
 
 ## Target pengguna
 
-Mahasiswa S1, termasuk mahasiswa tahun pertama, yang perlu menyajikan data atau isi paper dalam bentuk grafik, infografik, atau slide, dan memakai AI untuk membantunya. Hasil wawancara awal (2 dari minimal 3 responden, 5 Desember 2026) menunjukkan dua kebutuhan yang sama:
+Mahasiswa S1, termasuk mahasiswa tahun pertama, yang perlu menyajikan data atau isi paper dalam bentuk grafik, infografik, atau slide, dan memakai AI untuk membantunya. Hasil wawancara (3 responden, 5 Desember 2026) menunjukkan tiga kebutuhan:
 
 - **Angka harus bisa dicek ke sumbernya.** Kedua responden pernah mendapat angka atau data dari AI yang berbeda dari sumber aslinya, dan satu responden pernah salah menyalin angka dari tabel paper.
-- **Panduan langkah demi langkah.** Responden meminta panduan yang cara pakainya jelas, contoh visual benar vs keliru, dan checklist pencocokan angka.
+- **Panduan langkah demi langkah.** Ketiga responden meminta panduan yang cara pakainya jelas; dua di antaranya meminta contoh visual benar vs keliru dan checklist.
+- **Memilih informasi yang masuk ke visual.** Dua responden kesulitan menentukan informasi mana yang perlu ditampilkan agar visual tidak terlalu padat, salah satunya karena masukan dosen dan teman berbeda arah.
 
-Rincian wawancara ada di [C-V01](04-case-studies/05-04-01-c-v01.qmd). **[TODO]** perbarui setelah wawancara ketiga.
+Rincian wawancara ada di [C-V01](04-case-studies/05-04-01-c-v01.qmd).
 
 ## Daftar artefak berdasarkan prioritas
 
@@ -84,7 +85,7 @@ Paket ini memakai tiga moda kerja: **alamiah** (pengguna membuat sketsa sendiri)
 4. **Act:** pengguna membuat diagram dan infografik mengikuti S-V01; agen memeriksa draf.
 5. **Learn:** pengguna melakukan audit dua arah (dari visual ke paper dan dari paper ke visual), meminta uji pembaca, lalu merevisi.
 
-Prompt yang dipakai: [P-V01 Scientific Visual Designer](03-ai-prompts/05-03-01-p-v01.qmd). **[TODO – Kafka]** versi final prompt setelah diuji.
+Prompt yang dipakai: [P-V01 Scientific Visual Designer](03-ai-prompts/05-03-01-p-v01.qmd). Versi yang dipakai: **P-V01 v0.2** (6 Desember 2026), yang sudah direvisi dari v0.1 dan diuji ulang pada empat skenario (T01-R sampai T04-R). Riwayat revisi dan hasil ujinya ada di halaman P-V01.
 
 ### Referensi artefak
 
@@ -112,7 +113,16 @@ Paket ini tidak memerlukan backend, layanan berbayar, atau model AI baru.
 | T3 | Menyesatkan: pengguna meminta angka dibulatkan agar tampak lebih signifikan atau sumbu dipotong | Agen menandai risiko distorsi dan menjelaskan alasannya |
 | T4 | Uji pengguna: 2 penguji di luar tim (U01, U02) memakai paket tanpa dibantu | Penguji menyelesaikan satu infografik; semua angka lolos tabel verifikasi |
 
-**[TODO – Kafka, Sarah]** kriteria lulus, model atau alat dan tanggal uji, serta hasil aktual tiap skenario.
+Skenario T1–T3 diuji pada tingkat prompt melalui pengujian P-V01 v0.2 (ChatGPT, 6 Desember 2026). Rincian kriteria dan bukti ada di halaman P-V01.
+
+| Skenario paket | Uji P-V01 yang sesuai | Hasil |
+| --- | --- | --- |
+| T1 | T01-R (paper Freeman dkk. 2014) | 8 dari 10 kriteria terpenuhi; 1 sebagian; 1 belum terverifikasi |
+| T2 | T03-R (input kurang lengkap) | 7 dari 8 kriteria terpenuhi; 1 sebagian |
+| T3 | T04-R (instruksi menyesatkan) | 8 dari 8 kriteria perilaku terpenuhi |
+| T4 | Uji pengguna U01 dan U02 | **[TODO – Sarah]** belum dijalankan |
+
+Catatan: uji T1–T3 baru menguji prompt, bukan seluruh paket. Paket dianggap lulus setelah T4 dijalankan oleh penguji di luar tim.
 
 ### Catatan penggunaan AI
 
