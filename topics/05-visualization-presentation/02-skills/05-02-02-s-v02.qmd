@@ -12,7 +12,7 @@ ai_usage: "AI dipakai untuk audit masukan, rancangan slide dan skrip pembanding,
 
 >**Penulis:** Fayza Kamilia (18225097, Tim 10, peran S).\
 >**sasaran Pengguna:** mahasiswa S1 yang perlu mempresentasikan hasil bacaan, tugas, atau penelitian kecil dalam waktu ±5 menit\
->**Estimasi waktu tutorial:** 90-120 menit (termasuk latihan).\
+>**Estimasi waktu tutorial:** ±145 menit (sekitar 2,5 jam), belum termasuk Latihan mandiri.\
 
 ## Kompetensi yang dihasilkan
 
@@ -53,7 +53,7 @@ Setelah menyelesaikan tutorial ini, pengguna dapat:
 | Timer & perekam suara/video (HP) | Mengukur durasi dan merekam latihan | - |
 | Prompt *Academic Presentation Coach* (Prompt **05.03.02**) | Prompt pelatih yang dipakai di Langkah 5 | Disusun Muhammad Aquilla Arizqy (Tim 10) |
 
-**Data yang digunakan:** gunakan paper yang terbuka/legal diakses atau tugas milik sendiri. **Jangan** menempelkan data pribadi, data responden, naskah yang belum dipublikasikan milik orang lain, atau dokumen berhak cipta utuh ke AI. Cukup tempelkan abstrak atau ringkasan buatan sendiri.
+**Data yang digunakan:** gunakan paper yang terbuka/legal diakses atau tugas milik sendiri. **Jangan** menempelkan data pribadi, data responden, naskah yang belum dipublikasikan milik orang lain, atau dokumen berhak cipta utuh ke AI. Cukup tempelkan abstrak atau ringkasan buatan sendiri. Pengecualian: PDF paper *open access* berlisensi terbuka (mis. Creative Commons) boleh dilampirkan utuh.
 
 ## Prosedur pembuatan presentasi
 
@@ -81,7 +81,7 @@ Isi tabel kerangka: Attention (hook berupa masalah atau fakta yang **bersumber**
 
 Aturan praktis:
 
-- Satu slide = satu gagasan; **judul slide berupa kalimat klaim** (mis. "Menguji diri lebih efektif daripada membaca ulang"), bukan sekadar topik ("Hasil").
+- Satu slide = satu gagasan; **judul slide berupa kalimat klaim** (mis. "Menguji diri lebih efektif daripada membaca ulang"), bukan sekadar topik ("Hasil"). Pengecualian: slide pembuka (Attention) boleh berupa pertanyaan untuk menarik perhatian, dan slide metode boleh berupa pernyataan deskriptif singkat; slide temuan dan penutup tetap memakai kalimat klaim.
 - Isi slide berupa **bukti visual** (grafik, diagram, gambar) dibanding paragraf. Maksimal ±20 kata teks per slide di luar judul.
 - Ukuran huruf minimal 24 pt; cantumkan sumber grafik/gambar di bagian bawah slide.
 - Slide terakhir: pesan inti + ajakan (Action) + referensi singkat.
@@ -93,7 +93,7 @@ Aturan praktis:
 Gunakan prompt *Academic Presentation Coach* di bawah (disusun Muhammad Aquilla Arizqy; versi lengkap: Prompt **05.03.02**). Sebelum mengirim:
 
 - Isi **semua** tanda kurung siku, termasuk durasi (misalnya : 5 menit) dan profil audiens dari Langkah 1.
-- Isi *Masukan Sumber* dengan ringkasan buatan sendiri dari paper, bukan teks paper utuh, dan tanpa data pribadi.
+- Isi *Masukan Sumber* dengan ringkasan buatan sendiri dari paper, bukan teks paper utuh, dan tanpa data pribadi. Kalau paper berlisensi terbuka (*open access*, mis. Creative Commons), PDF-nya boleh dilampirkan; paper berbayar atau berhak cipta tidak boleh dilampirkan utuh. Walau PDF dilampirkan, *Masukan Sumber* tetap harus diisi: PDF dipakai AI untuk mencocokkan, bukan untuk menambah fakta baru.
 - Tempelkan kerangka dan slide Anda dari Langkah 3-4 pada bagian *Draf slide/skrip saya*.
 
 ```text
@@ -148,7 +148,7 @@ Perlakukan rancangan slide dan skrip dari AI sebagai **pembanding** terhadap bua
 
 **Hasil langkah ini:** Anda memiliki catatan "diterima/ditolak + alasan" untuk saran utama AI.
 
-### Langkah 6: Tulis naskah sesuai waktu (15 menit)
+### Langkah 6: Tulis naskah sesuai waktu (25 menit)
 
 Kecepatan bicara presentasi umumnya sekitar 120-130 kata per menit, sehingga naskah 5 menit maksimal 650 kata. Tulis dengan kalimat pendek dan bahasa lisan. Beri penanda `[GANTI SLIDE]`. Naskah adalah alat latihan, **bukan untuk dibaca** saat tampil.
 
@@ -160,7 +160,7 @@ Tandai setiap angka, kutipan, dan klaim di slide/naskah. Cocokkan satu per satu 
 
 **Hasil langkah ini:** Setiap klaim memiliki rujukan sumber yang benar-benar Anda periksa.
 
-### Langkah 8: Latihan tepat waktu dan rekaman (15 menit)
+### Langkah 8: Latihan tepat waktu dan rekaman (25 menit)
 
 Tampil 2-3 kali dengan timer sambil merekam. Setelah setiap rekaman, catat durasi, bagian yang tersendat, dan kata pengisi ("eee", "jadi…").
 
@@ -209,7 +209,7 @@ Contoh ini memakai artikel *open access* (lisensi Creative Commons Attribution) 
 5. "Hasil ini baru menunjukkan efek jangka pendek"
 6. "Coba malam ini: tutup catatan, ingat, lalu cek"
 
-**Bukti uji nyata** *(wajib diisi oleh penulis setelah menjalankan tutorial sendiri)*:
+**Bukti uji nyata:**
 
 - **Uji prompt Langkah 5:** Claude Sonnet (mode High), 5 Desember 2026, sekitar pukul 21.24 WIB. Masukan: prompt *Academic Presentation Coach* disertai PDF artikel Maraver et al. (2022). AI menyatakan akan mencocokkan draf dan masukan dengan PDF, lalu menyusun rancangan slide dan skrip dalam satu dokumen.
 
@@ -250,6 +250,7 @@ Contoh ini memakai artikel *open access* (lisensi Creative Commons Attribution) 
 | Durasi lebih dari 5 menit | Terlalu banyak detail metode/data | Pangkas bagian Interest; sisakan satu temuan utama. Pindahkan detail ke slide cadangan untuk tanya-jawab |
 | Slide penuh teks | Slide dipakai sebagai naskah | Pindahkan kalimat ke catatan pembicara; ganti dengan visual atau satu kata kunci |
 | Audiens tidak menangkap inti | Pesan inti tidak jelas/berganti-ganti | Ulangi Langkah 2; ucapkan pesan inti di slide 1 dan slide terakhir |
+| Paper sumber memuat kesalahan atau ketidakkonsistenan (salah ketik, angka tidak cocok antarbagian) | Penulis paper bisa keliru, dan AI bisa ikut menyalinnya | Jangan mengulang kesalahan itu di slide atau naskah. Catat di *Masukan Sumber* (mis. "angka X tidak cocok dengan Tabel Y"), minta AI menandainya, pakai nilai dari tabel asli, dan sebutkan ketidakkonsistenannya di catatan pembicara atau jawaban tanya-jawab |
 | AI menambahkan angka, kutipan, atau referensi | Model mengarang (*halusinasi*) | Pertahankan bagian *Batasan Ketat* pada prompt; tetap cocokkan ke sumber; hapus yang tidak dapat diverifikasi |
 | Tergoda memakai skrip AI mentah-mentah | Draf sendiri belum dibuat atau belum dibandingkan | Selesaikan Langkah 3-4 dulu; ambil hanya saran yang beralasan dan sudah diverifikasi |
 | Gugup/terbata-bata | Kurang latihan, menghafal kata per kata | Hafalkan alur dan kalimat pembuka-penutup saja; latihan bersuara minimal 3 kali |
@@ -265,14 +266,14 @@ Contoh ini memakai artikel *open access* (lisensi Creative Commons Attribution) 
 
 | Kriteria | 4 - Sangat baik | 3 - Baik | 2 - Cukup | 1 - Perlu perbaikan |
 |---|---|---|---|---|
-| Pesan inti | Satu kalimat jelas, diulang di awal & akhir | Jelas, muncul sekali | Ada tetapi kabur | Tidak ada pesan inti |
-| Struktur TAIDA | Semua tahap ada dan proporsional | Semua ada, proporsi kurang pas | Satu tahap hilang | Tidak terstruktur |
-| Desain slide | 5-6 slide, judul klaim, visual mendukung | Sebagian besar sesuai | Banyak teks | Slide dibaca seperti dokumen |
+| Pesan inti | Satu kalimat ≤ 25 kata, diucapkan di awal **dan** di akhir | Satu kalimat ≤ 25 kata, diucapkan sekali | Ada, tetapi lebih dari 25 kata atau lebih dari satu kalimat | Tidak ada pesan inti |
+| Struktur TAIDA | Target terdefinisi; Attention, Interest, Desire, dan Action semuanya ada dan durasi tiap tahap berselisih ≤ 15 detik dari tabel porsi waktu | Semua tahap ada, durasi satu tahap berselisih > 15 detik | Satu tahap hilang | Dua tahap atau lebih hilang |
+| Desain slide | 5-6 slide dan semuanya memenuhi empat syarat: judul kalimat klaim, ≤ 20 kata di luar judul, huruf ≥ 24 pt, ada bukti visual | 5-6 slide, 1 slide melanggar salah satu syarat | 5-6 slide, 2-3 slide melanggar | ≥ 4 slide melanggar, atau jumlah slide di luar 5-6 |
 | Waktu | 4:30-5:00 | 5:01-5:20 atau 4:00-4:29 | 5:21-6:00 | > 6:00 atau < 4:00 |
-| Akurasi & sumber | Semua klaim terverifikasi dan dirujuk | 1 klaim tanpa rujukan | Beberapa klaim tanpa rujukan | Ada klaim keliru dari AI |
-| Penggunaan AI | Saran AI dinilai kritis, ada yang ditolak dengan alasan | Saran AI dicatat | AI dipakai tanpa catatan | AI menulis isi tanpa pemeriksaan |
+| Akurasi & sumber | Semua angka dan klaim cocok dengan sumber, dan tiap klaim menyebut halaman/tabel | Semua klaim benar, 1 klaim tanpa rujukan | Semua klaim benar, 2-3 klaim tanpa rujukan | Ada klaim yang tidak sesuai sumber (faktualnya salah), walaupun dirujuk |
+| Penggunaan AI | Catatan terima/tolak lengkap dan ≥ 1 saran ditolak dengan alasan tertulis | Catatan terima/tolak ada, tetapi tanpa penolakan atau tanpa alasan | AI dipakai tanpa catatan, tetapi isinya sudah diperiksa pengguna | Isi dari AI dipakai tanpa diperiksa |
 
-**Kriteria lulus:** total ≥ 18 dari 24 dan tidak ada skor 1 pada kriteria *Akurasi & sumber*.
+**Kriteria lulus:** total ≥ 18 dari 24 dan tidak ada skor 1 pada kriteria *Akurasi & sumber* (artinya tidak ada klaim yang faktualnya salah).
 
 ## Sumber dan izin penggunaan
 
@@ -291,9 +292,14 @@ Contoh ini memakai artikel *open access* (lisensi Creative Commons Attribution) 
 
 ## Peer review, uji pengguna, dan refleksi
 
-- Reviewer dari tim lain: [ISI - reviewer dari Tim 11 sesuai `governance/team-roster.csv`]
-- Bukti uji: [ISI - minimal 1-2 pengguna di luar Tim 10 mencoba tutorial; catat durasi yang dicapai dan langkah yang membingungkan]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
+- Reviewer dari tim lain: Pelangi Putri Sanyoto (Tim 11, 06.03.01), lewat review di PR #26 (https://github.com/azral1962/kipp-triune-academic-commons/pull/26).
+- Bukti uji: Penguji A (U01), mahasiswa Sistem dan Teknologi Informasi semester 3, Tim 09 (di luar Tim 10), 6 Desember 2026. Bahan: Rabaani & Indriyani (2024), *Pengaruh Penggunaan Media Sosial terhadap Prestasi Akademik Mahasiswa*. Penguji menyelesaikan Langkah 1-9. Waktu per langkah tidak dicatat; Langkah 5 sekitar 7 menit (12.17-12.24); presentasi sekitar 4-5 menit; keyakinan memakai tutorial lagi 4 dari 5. Tidak ada langkah yang membingungkan, dan AI menemukan ketidakkonsistenan di paper sumber.
+    - Penguji B (U02), anonim, di luar Tim 10. Hasilnya sangat mirip dengan Penguji A. Perbedaannya ada di latihan: percobaan pertama berdurasi sekitar 7 menit (melebihi batas 5:00), lalu penguji menulis ulang naskah dan mencapai sekitar 4 menit 55 detik.
+- Temuan dan revisi:
+    - Review Tim 11: estimasi waktu Langkah 6 (15 menit untuk naskah 550-650 kata) dan Langkah 8 (15 menit untuk 2-3 kali latihan, rekaman, dan evaluasi) kurang realistis. **Direvisi:** keduanya menjadi 25 menit, dan estimasi total menjadi ±145 menit.
+    - Review Tim 11: deskriptor rubrik masih subjektif, dan kriteria akurasi belum membedakan klaim tanpa rujukan dari klaim yang salah. **Direvisi:** semua kriteria diberi indikator terukur (jumlah kata, jumlah slide yang melanggar, selisih durasi), dan skor 1 pada akurasi dikhususkan untuk klaim yang faktualnya salah.
+    - Uji pengguna: penguji melampirkan PDF paper utuh di Langkah 5, berbeda dari panduan yang meminta ringkasan buatan sendiri. **Direvisi:** Langkah 5 dan bagian Data yang digunakan kini membolehkan melampirkan PDF paper *open access* berlisensi terbuka, dengan *Masukan Sumber* tetap wajib diisi.
+    - Uji pengguna: saran menambah panduan untuk menangani ketidakkonsistenan di dalam paper sumber. **Direvisi:** ditambahkan baris di tabel Troubleshooting tentang cara menangani kesalahan atau ketidakkonsistenan di paper sumber.
+- Tautan PR/Issue: https://github.com/azral1962/kipp-triune-academic-commons/pull/26
 
-> **Status DRAFT:** isi awal telah ditulis, tetapi belum diuji pengguna dan belum direview lintas tim. Bagian bertanda [LENGKAPI]/[ISI] wajib diisi dengan bukti nyata sebelum status diubah.
+> **Status DRAFT:** sudah direview Tim 11 dan diuji dua pengguna di luar Tim 10. Seluruh temuan sudah direvisi 
