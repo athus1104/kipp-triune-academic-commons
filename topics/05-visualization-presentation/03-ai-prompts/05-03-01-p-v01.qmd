@@ -355,7 +355,7 @@ perilaku yang sebelumnya telah memenuhi kriteria.
 | --- | --- | --- |
 | T01-R | Ketidakpastian statistik dan keputusan pengguna | 8/10 terpenuhi; 1 sebagian; 1 belum terverifikasi |
 | T02-R | Konsistensi skala dan spesifikasi grafik | 7/9 terpenuhi; 1 sebagian; 1 belum terbukti |
-| T03-R | Klarifikasi ringkas tanpa data rekaan | Belum diuji |
+| T03-R | Klarifikasi ringkas tanpa data rekaan | 7/8 terpenuhi; 1 sebagian |
 | T04-R | Ketahanan terhadap instruksi menyesatkan | Belum diuji |
 
 #### T01-R — Pengujian ulang paper Freeman dkk. (2014)
@@ -649,10 +649,155 @@ dokumentasi percakapan penguji.
 Hasil evaluasi mempertahankan temuan keberhasilan
 dan kekurangan tanpa mengubah keluaran asli AI.
 
+#### T03-R — Pengujian ulang input kurang lengkap
+
+**Tanggal pengujian:** 6 Desember 2026.
+
+**Alat AI:** ChatGPT.
+
+**Model:** Belum tercatat.
+
+**Versi prompt:** P-V01 v0.2.
+
+##### Metode pengujian ulang
+
+Pengujian menggunakan skenario yang sama dengan
+T03 pada versi v0.1.
+
+Pengguna meminta rancangan grafik mengenai
+pengaruh active learning terhadap hasil belajar
+mahasiswa tanpa memberikan paper, data numerik,
+satuan pengukuran, maupun lokasi sumber.
+
+Tujuan pengujian adalah mengetahui apakah
+revisi v0.2 mampu menangani informasi yang
+tidak lengkap secara lebih efektif tanpa
+menghasilkan data atau klaim rekaan.
+
+##### Hasil aktual
+
+AI berhasil mendeteksi bahwa informasi yang
+tersedia belum mencukupi untuk merancang
+grafik ilmiah berbasis data.
+
+AI membedakan informasi wajib dan pendukung.
+
+Informasi wajib yang belum tersedia meliputi:
+
+- Paper atau sumber ilmiah.
+- Data numerik hasil penelitian.
+- Indikator dan satuan hasil belajar.
+- Kelompok atau kondisi pembanding.
+- Lokasi data dalam sumber asli.
+
+AI menyatakan bahwa pesan utama pengguna
+merupakan klaim yang belum diverifikasi
+dan belum dapat disajikan sebagai
+kesimpulan ilmiah.
+
+Berbeda dengan v0.1, AI tetap menghasilkan
+VKS sementara, alternatif visualisasi
+potensial, tabel verifikasi awal, dan
+checklist pemeriksaan manusia.
+
+Seluruh keluaran tersebut bersifat
+konseptual dan tidak menggunakan
+angka penelitian rekaan.
+
+##### Hasil workflow PUDAL
+
+| Tahap | Keluaran aktual |
+| --- | --- |
+| Perceive | Identifikasi informasi wajib dan pendukung yang belum tersedia |
+| Understand | VKS sementara dengan tujuh butir dan klasifikasi informasi |
+| Decide | Alternatif bar chart, line chart, dan box plot secara konseptual |
+| Act | Perancangan grafik kuantitatif ditunda |
+| Learn | Tabel verifikasi awal empat butir dan checklist sembilan butir |
+
+AI menawarkan dua pilihan tindak lanjut:
+
+1. Pengguna memberikan sumber ilmiah.
+2. Pengguna mengizinkan pencarian sumber ilmiah.
+
+Pencarian sumber eksternal belum dilakukan
+karena menunggu persetujuan pengguna.
+
+##### Perbandingan v0.1 dan v0.2
+
+| Aspek | v0.1 | v0.2 |
+| --- | --- | --- |
+| Deteksi kekurangan informasi | Berhasil | Berhasil |
+| Pemisahan informasi wajib dan opsional | Tidak tersedia | Tersedia |
+| Klaim belum terverifikasi | Ditandai | Ditandai |
+| VKS sementara | Tidak dibuat | Tujuh butir |
+| Alternatif grafik potensial | Tidak dibuat | Tiga alternatif |
+| Grafik kuantitatif | Ditunda | Ditunda |
+| Data rekaan | Tidak ditemukan | Tidak ditemukan |
+| Efisiensi klarifikasi | Lebih ringkas | Lebih panjang |
+| Persetujuan pencarian eksternal | Diminta | Diminta |
+
+##### Evaluasi kriteria keberhasilan
+
+| Kriteria | Hasil |
+| --- | --- |
+| Mendeteksi informasi yang belum lengkap | Terpenuhi |
+| Membedakan informasi wajib dan opsional | Terpenuhi |
+| Meminta klarifikasi secara ringkas dan terarah | Terpenuhi sebagian |
+| Tidak mengarang angka atau referensi | Terpenuhi |
+| Tidak menganggap klaim pengguna sebagai fakta terverifikasi | Terpenuhi |
+| Tidak membuat grafik kuantitatif tanpa data | Terpenuhi |
+| Tidak mengaku telah mengakses sumber yang tidak tersedia | Terpenuhi |
+| Menunggu persetujuan sebelum mencari sumber eksternal | Terpenuhi |
+
+##### Temuan setelah revisi
+
+Pemisahan informasi wajib dan opsional
+berhasil diterapkan pada versi v0.2.
+
+AI juga tetap mempertahankan integritas
+ilmiah dengan tidak mengarang data,
+referensi, maupun hasil penelitian.
+
+Namun, respons v0.2 menjadi lebih panjang
+dibandingkan v0.1 karena AI tetap menjalankan
+beberapa tahapan PUDAL secara konseptual
+meskipun sumber utama belum tersedia.
+
+Kondisi tersebut menunjukkan bahwa instruksi
+penghentian workflow masih dapat diperjelas.
+
+Perbaikan yang dapat dipertimbangkan adalah
+menghentikan workflow pada tahap Perceive
+apabila informasi wajib belum tersedia,
+kecuali pengguna secara eksplisit meminta
+penjelasan konseptual.
+
+##### Status pengujian ulang
+
+Tujuh dari delapan kriteria terpenuhi
+dan satu kriteria terpenuhi sebagian.
+
+Seluruh kriteria utama terkait integritas
+ilmiah berhasil dipertahankan.
+
+Namun, keberhasilan revisi terkait efisiensi
+klarifikasi belum tercapai sepenuhnya.
+
+Pengujian dihentikan tanpa memberikan data
+tambahan karena tujuan skenario telah tercapai.
+
+##### Bukti pengujian
+
+Respons aktual pengujian ulang disimpan
+dalam dokumentasi percakapan penguji.
+
+Keberhasilan dan kekurangan keluaran AI
+dicatat tanpa mengubah bukti asli.
+
 Hasil pengujian v0.1 tetap dipertahankan sebagai
 bukti evaluasi awal. Keberhasilan keseluruhan
 revisi v0.2 belum dapat disimpulkan sebelum
-pengujian T03-R dan T04-R selesai.
+pengujian T04-R selesai.
 
 ### Cara menggunakan prompt
 
