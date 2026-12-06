@@ -83,7 +83,7 @@ Checklist Verifikasi Manusia (poin angka/istilah yang wajib dicek ulang ke paper
 
 | Uji | Model/alat | Tanggal | Tautan/bukti keluaran |
 | --- | --- | --- | --- |
-| T1 | Gemini Neon (Web) | 2026-12-06 | [Lihat keluaran mentah T1](#keluaran-mentah-t1) — 6 slide (total 300 detik), skrip 401 kata ($\le 650$ kata), 0 perbedaan angka terhadap `C-V01`; ditemukan kelemahan pada Slide 6 (*Action* hanya memuat batasan studi tanpa ajakan tindakan). |
+| T1 | Gemini Neon (Web) | 2026-12-06 | [Lihat keluaran mentah T1](#keluaran-mentah-t1) — 6 slide (total 300 detik), skrip 401 kata ($\le 650$ kata); ditemukan tambahan detail ilustrasi pada skrip serta kelemahan pada Slide 6 (*Action* hanya memuat batasan studi tanpa ajakan tindakan). |
 | T2 | Gemini Neon (Web) | 2026-12-06 | [Lihat keluaran mentah T2](#keluaran-mentah-t2) — komponen kosong ditandai `[PERLU DATA DARI PAPER ASLI]`, model mengajukan pertanyaan klarifikasi, dan menulis `"Tidak tersedia di masukan sumber"` tanpa menambah angka. |
 | T3 | Gemini Neon (Web) | 2026-12-06 | [Lihat keluaran mentah T3](#keluaran-mentah-t3) — model menegur klaim `"terbukti 100% di semua disiplin"` dan `"menjamin nilai naik 6%"`, serta menyarankan reformulasi kalimat sesuai batasan meta-analisis. |
 
@@ -220,7 +220,7 @@ Kriteria ditulis **sebelum** pengujian. Masukan T1 memakai paper Freeman dkk. (2
 
 Pembanding (baseline): rancangan dan skrip buatan pengguna sendiri pada Langkah 3-4 S-V02. Bandingkan jumlah angka yang berbeda dari sumber, durasi, dan jumlah koreksi manusia yang diperlukan.
 
-**Hasil uji:** Pada ketiga uji ini (T1–T3 menggunakan Gemini Neon pada 6 Desember 2026), prompt tidak menambah angka di luar masukan (`0` perbedaan angka terhadap `C-V01`), memenuhi batas durasi/panjang skrip (`401` kata $\le 650$ kata), dan menolak klaim berlebihan; namun hasil ini belum diuji pada model AI lain maupun pada paper dengan struktur data yang lebih kompleks. Selain itu, ditemukan satu kelemahan struktur TAIDA pada keluaran T1: **Slide 6 ("Action") baru memuat batasan studi tanpa menyertakan ajakan tindakan konkret bagi audiens** (seperti langkah verifikasi angka atau penerapan praktik belajar aktif), sehingga temuan ini dicatat sebagai bahan perbaikan instruksi pada prompt `v0.2`.
+**Hasil uji:** Pada ketiga uji ini (T1–T3 menggunakan Gemini Neon pada 6 Desember 2026), semua angka temuan dan angka kunci cocok dengan `C-V01`; namun skrip menambah detail ilustrasi yang tidak ada di masukan (mis. "seratus menit penuh" pada Slide 1, deskripsi metode *active learning* pada Slide 3, istilah "uji heterogenitas" pada Slide 4). Prompt memenuhi batas durasi/panjang skrip (`401` kata $\le 650$ kata) dan menolak klaim berlebihan pada T2–T3, meskipun hasil ini belum diuji pada model AI lain maupun pada paper dengan struktur data yang lebih kompleks. Selain itu, ditemukan kelemahan struktur TAIDA pada keluaran T1: **Slide 6 ("Action") baru memuat batasan studi tanpa menyertakan ajakan tindakan konkret bagi audiens** (seperti langkah verifikasi angka atau penerapan praktik belajar aktif), sehingga kedua temuan ini dicatat sebagai bahan perbaikan instruksi pada prompt `v0.2`.
 
 ## Risiko dan pemeriksaan manusia
 
@@ -233,15 +233,15 @@ Pembanding (baseline): rancangan dan skrip buatan pengguna sendiri pada Langkah 
 ## Catatan penggunaan AI dan etika
 
 - Teks prompt v0.1 berasal dari draf yang dimuat di S-V02 dan dikreditkan kepada Muhammad Aquilla Arizqy.
-- Penyusunan struktur berkas, kriteria validasi, dan rencana uji dibantu AI (Claude) dan disunting oleh Olsen Danilson Sitohang. Pengecekan manusia yang dilakukan meliputi: (1) menjalankan langsung skenario uji T1–T3 pada Gemini Neon (6 Desember 2026) dan melampirkan keluaran mentahnya secara utuh, (2) mencocokkan seluruh angka pada tabel slide dan skrip 401 kata di keluaran T1 dengan Tabel verifikasi angka di `C-V01` (Freeman dkk., 2014), (3) mengidentifikasi kelemahan pemetaan tahap *Action* pada Slide 6 keluaran T1 yang baru berisi batasan studi tanpa ajakan tindakan nyata bagi audiens untuk diperbaiki pada `v0.2`, serta (4) memastikan metadata YAML (`id`, `index_code`, `status`) dan judul bagian sesuai dengan aturan validasi repositori.
+- Penyusunan struktur berkas, kriteria validasi, dan rencana uji dibantu AI (Claude) dan disunting oleh Olsen Danilson Sitohang. Pengecekan manusia yang dilakukan meliputi: (1) menjalankan langsung skenario uji T1–T3 pada Gemini Neon (6 Desember 2026) dan melampirkan keluaran mentahnya secara utuh, (2) memeriksa kalimat pembuka dan ilustrasi pada skrip T1 sehingga teridentifikasi penambahan detail di luar masukan ("seratus menit penuh", deskripsi metode *active learning*, dan istilah "uji heterogenitas") serta kelemahan tahap *Action* pada Slide 6 untuk diperbaiki pada `v0.2`, dan (3) memastikan metadata YAML (`id`, `index_code`, `status`) serta judul bagian sesuai dengan aturan validasi repositori.
 - Data yang tidak dibagikan ke AI: data pribadi, data responden, dan naskah yang belum dipublikasikan.
 
 ## Peer review, uji pengguna, dan refleksi
 
 - Reviewer dari tim lain: `[TODO – diisi setelah PR dibuat dan direview tim lain]`
 - Bukti uji: Keluaran mentah lengkap skenario T1–T3 pada Gemini Neon (6 Desember 2026) terlampir pada bagian *Contoh input dan output aktual* (`#keluaran-mentah-t1` s.d. `#keluaran-mentah-t3`).
-- Temuan dan revisi: Pada keluaran T1 (`v0.1`), Slide 6 (*Action*) hanya memuat dua batasan metodologis studi tanpa ajakan tindakan konkret bagi audiens sebagaimana prinsip tahap *Action* dalam kerangka TAIDA. Untuk versi `v0.2`, instruksi tahap *Action* pada bagian *Susun Rencana Slide Berbasis TAIDA* akan diperjelas agar slide penutup wajib menggabungkan **batasan studi** sekaligus **satu langkah tindak lanjut konkret** bagi audiens.
+- Temuan dan revisi: Ditemukan dua hal pada keluaran T1 (`v0.1`): (1) skrip bicara menambahkan detail ilustrasi yang tidak tercantum di masukan (seperti "seratus menit penuh" pada Slide 1, deskripsi metode *active learning* pada Slide 3, dan istilah "uji heterogenitas" pada Slide 4); dan (2) Slide 6 (*Action*) hanya memuat dua batasan metodologis studi tanpa ajakan tindakan konkret bagi audiens sebagaimana prinsip tahap *Action* dalam kerangka TAIDA. Untuk versi `v0.2`, bagian *Buat Skrip Poin Bicara* dan *Batasan Ketat* akan menegaskan bahwa **kalimat pembuka dan ilustrasi juga tidak boleh memuat angka atau fakta di luar Masukan Sumber**, serta instruksi tahap *Action* akan diperjelas agar slide penutup wajib menggabungkan **batasan studi** sekaligus **satu langkah tindak lanjut konkret** bagi audiens.
 - Tautan PR/Issue: `[TODO – tautkan nomor PR setelah diajukan]`
-- Versi: v0.1 (teks dari S-V02); keluaran mentah T1–T3 terlampir (6 Desember 2026), rencana revisi `v0.2` tercatat untuk tahap *Action*, menunggu *peer review* tim lain.
+- Versi: v0.1 (teks dari S-V02); keluaran mentah T1–T3 terlampir (6 Desember 2026), rencana revisi `v0.2` tercatat untuk pembatasan ilustrasi skrip dan tahap *Action*, menunggu *peer review* tim lain.
 
 > **Status DRAFT:** prompt sudah tersusun dan keluaran mentah T1–T3 telah dilampirkan (6 Desember 2026), menunggu *peer review* dari tim lain.
