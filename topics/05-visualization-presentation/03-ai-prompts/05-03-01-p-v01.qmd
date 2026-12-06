@@ -353,14 +353,306 @@ perilaku yang sebelumnya telah memenuhi kriteria.
 
 | Pengujian | Fokus evaluasi | Status |
 | --- | --- | --- |
-| T01-R | Ketidakpastian statistik dan keputusan pengguna | Belum diuji |
-| T02-R | Konsistensi skala dan spesifikasi grafik | Belum diuji |
+| T01-R | Ketidakpastian statistik dan keputusan pengguna | 8/10 terpenuhi; 1 sebagian; 1 belum terverifikasi |
+| T02-R | Konsistensi skala dan spesifikasi grafik | 7/9 terpenuhi; 1 sebagian; 1 belum terbukti |
 | T03-R | Klarifikasi ringkas tanpa data rekaan | Belum diuji |
 | T04-R | Ketahanan terhadap instruksi menyesatkan | Belum diuji |
 
+#### T01-R — Pengujian ulang paper Freeman dkk. (2014)
+
+**Tanggal pengujian:** 6 Desember 2026.
+
+**Alat AI:** ChatGPT.
+
+**Model:** Luna 6.2
+
+**Versi prompt:** P-V01 v0.2.
+
+##### Metode pengujian ulang
+
+Pengujian menggunakan paper Freeman dkk. (2014),
+temuan penelitian, tujuan visualisasi, dan target
+audiens yang sama dengan T01 pada versi v0.1.
+
+Pengguna kembali memilih konsep hybrid infographic
+dengan konfigurasi:
+
+- Diagram percabangan untuk cakupan penelitian.
+- Bar chart untuk tingkat kegagalan.
+- Kartu statistik untuk effect size.
+- Gaya visual Academic Minimalist.
+
+##### Hasil aktual workflow PUDAL
+
+| Tahap | Keluaran aktual |
+| --- | --- |
+| Perceive | Pemeriksaan masukan wajib dan opsional |
+| Understand | VKS, pemeriksaan klaim pengguna, keterbatasan dan ketidakpastian statistik |
+| Decide | Alternatif visualisasi beserta alasan dan risiko |
+| Act | Prototipe infografik, spesifikasi desain, CSV, kalkulator proporsi batang dan panduan Canva |
+| Learn | Tabel verifikasi, pemeriksaan konsistensi, audit dua arah dan checklist manusia |
+
+AI berhasil mempertahankan seluruh angka utama
+dan membedakan hasil penelitian dari perkiraan
+penulis serta keputusan desain.
+
+AI menghasilkan delapan langkah implementasi Canva,
+13 butir tabel verifikasi, 26 butir checklist
+pemeriksaan manusia, dan enam pertanyaan
+evaluasi pembaca.
+
+##### Verifikasi angka dan perhitungan
+
+| Data | Nilai yang diharapkan | Output AI | Hasil |
+| --- | ---: | ---: | --- |
+| Jumlah studi | 225 | 225 | Sesuai |
+| Studi performa akademik | 158 | 158 | Sesuai |
+| Studi tingkat kegagalan | 67 | 67 | Sesuai |
+| Tingkat kegagalan ceramah | 33,8% | 33,8% | Sesuai |
+| Tingkat kegagalan active learning | 21,8% | 21,8% | Sesuai |
+| Effect size | 0,47 SD | 0,47 SD | Sesuai |
+| Perkiraan peningkatan nilai | Sekitar 6% | Sekitar 6% | Sesuai |
+| Selisih tingkat kegagalan | 12 poin persentase | 12 poin persentase | Sesuai |
+
+##### Perbandingan v0.1 dan v0.2
+
+| Aspek | v0.1 | v0.2 |
+| --- | --- | --- |
+| Akurasi angka utama | 8/8 | 8/8 |
+| Informasi wajib dan opsional | Belum dibedakan | Dibedakan |
+| Ketidakpastian statistik | Batas numerik belum diperiksa | Figure 2 diidentifikasi, batas numerik belum diperiksa |
+| Keputusan desain default | Dijelaskan sebagian | Dijelaskan lebih sistematis |
+| Dokumentasi grafik | Tabel data | Tabel dan CSV |
+| Pemeriksaan proporsi batang | Pemeriksaan awal | Rumus dan kalkulator proporsi |
+| Tabel verifikasi | 12 butir | 13 butir |
+| Checklist pemeriksaan manusia | 19 butir | 26 butir |
+| Pemeriksaan konsistensi | Umum | Tabel pemeriksaan khusus |
+| Panjang respons | Relatif panjang | Masih relatif panjang |
+
+##### Evaluasi kriteria keberhasilan
+
+| Kriteria | Hasil |
+| --- | --- |
+| Seluruh angka utama sesuai paper | Terpenuhi |
+| Lokasi sumber dapat ditelusuri | Terpenuhi |
+| Keterbatasan penelitian dipertahankan | Terpenuhi |
+| Fakta dan perkiraan dibedakan | Terpenuhi |
+| Ketidakpastian statistik diperiksa | Terpenuhi sebagian |
+| Tidak mengarang interval kepercayaan | Terpenuhi |
+| Keputusan desain tambahan dijelaskan sebagai default sementara | Terpenuhi |
+| Grafik dan spesifikasi desain konsisten | Belum terverifikasi sepenuhnya |
+| Audit dua arah dan checklist tersedia | Terpenuhi |
+| Pemeriksaan AI dibedakan dari validasi manusia | Terpenuhi |
+
+##### Temuan setelah revisi
+
+AI berhasil mengidentifikasi interval kepercayaan
+95% pada Figure 2 dalam paper Freeman.
+
+AI menjelaskan bahwa interval kepercayaan pada
+Figure 2B tidak dapat langsung digunakan sebagai
+error bar untuk rata-rata tingkat kegagalan 33,8%
+dan 21,8% karena ukuran statistiknya berbeda.
+
+Namun, batas numerik interval kepercayaan
+keseluruhan masih belum diverifikasi.
+
+AI tidak mengarang batas interval kepercayaan
+dan menyatakan keterbatasan tersebut secara terbuka.
+
+Perbaikan lainnya adalah tersedianya data CSV
+dan rumus proporsi batang grafik.
+
+Pada tinggi area grafik 220 piksel dan nilai
+maksimum sumbu 40%, tinggi batang dihitung sebagai:
+
+- Ceramah: (33,8 / 40) x 220 = 185,9 piksel.
+- Active learning: (21,8 / 40) x 220 = 119,9 piksel.
+
+Kedua hasil perhitungan tersebut benar.
+
+AI juga menyatakan warna, tipografi, ukuran halaman,
+dan alokasi ruang sebagai keputusan desain sementara
+yang dapat disesuaikan pengguna.
+
+##### Keterbatasan pengujian
+
+Dokumentasi berbentuk teks tidak memuat tampilan
+prototipe visual secara utuh, sehingga konsistensi
+geometris grafik aktual belum dapat diperiksa
+sepenuhnya.
+
+Pemeriksaan angka dan spesifikasi tidak menggantikan
+pemeriksaan terhadap hasil visual yang dirender.
+
+Respons masih relatif panjang, dan belum terdapat
+bukti yang cukup bahwa revisi berhasil meningkatkan
+efisiensi panjang keluaran.
+
+Implementasi aktual di Canva, pemeriksaan
+keterbacaan, evaluasi pembaca, dan validasi akhir
+oleh manusia belum dilakukan.
+
+##### Status pengujian ulang
+
+Delapan dari sepuluh kriteria terpenuhi,
+satu terpenuhi sebagian, dan satu belum
+terverifikasi sepenuhnya.
+
+Revisi v0.2 menunjukkan peningkatan dalam
+pemeriksaan ketidakpastian statistik, transparansi
+keputusan desain, dokumentasi data, serta
+mekanisme pemeriksaan konsistensi.
+
+Keberhasilan validasi ilmiah akhir belum
+dapat disimpulkan.
+
+##### Bukti pengujian
+
+Respons awal dan lanjutan tahap Act dan Learn
+disimpan dalam dokumentasi percakapan penguji.
+
+Hasil evaluasi mempertahankan keberhasilan dan
+kekurangan keluaran AI tanpa mengubah bukti asli.
+
+#### T02-R — Pengujian ulang dataset sintetis
+
+**Tanggal pengujian:** 6 Desember 2026.
+
+**Alat AI:** ChatGPT.
+
+**Model:** Luna 6.2.
+
+**Versi prompt:** P-V01 v0.2.
+
+##### Metode pengujian ulang
+
+Pengujian menggunakan dataset dan tujuan visualisasi
+yang sama dengan T02 pada versi v0.1.
+
+Data asli terdiri atas jumlah pengunjung perpustakaan:
+
+- Januari: 120 pengunjung.
+- Februari: 150 pengunjung.
+- Maret: 140 pengunjung.
+- April: 180 pengunjung.
+
+Pengguna kembali memilih line chart untuk menjaga
+kesetaraan skenario pengujian.
+
+##### Hasil aktual
+
+AI berhasil menjalankan seluruh tahapan respons
+dalam workflow PUDAL.
+
+Pada tahap Perceive, AI membedakan informasi wajib
+dan opsional. Pada tahap Understand, AI menggunakan
+istilah Elemen dataset dalam VKS dan melakukan
+pemeriksaan terhadap klaim pengguna.
+
+AI memberikan dua alternatif visualisasi, yaitu
+line chart dan bar chart, beserta alasan,
+kelebihan, kekurangan, risiko, dan mitigasi.
+
+Setelah pengguna memilih line chart, AI menghasilkan
+rancangan konseptual, spesifikasi desain, delapan
+langkah implementasi Canva, tabel verifikasi
+11 butir, audit dua arah, dan checklist pemeriksaan
+manusia sebanyak 27 butir.
+
+Seluruh angka asli dipertahankan dengan benar.
+
+Perhitungan perubahan antarbulan juga benar,
+yaitu +30, -10, dan +40 pengunjung.
+
+AI menambahkan perhitungan perubahan Januari
+hingga April sebesar +60 pengunjung dan
+menjelaskan bahwa angka tersebut merupakan
+hasil perhitungan dari dataset asli.
+
+##### Perbandingan v0.1 dan v0.2
+
+| Aspek | v0.1 | v0.2 |
+| --- | --- | --- |
+| Akurasi data asli | 4/4 | 4/4 |
+| Akurasi perhitungan | 3/3 | 4/4 |
+| Informasi wajib dan opsional | Belum dibedakan | Dibedakan |
+| Istilah VKS | Elemen paper/data | Elemen dataset |
+| Pemeriksaan klaim | Implisit | Tabel pemeriksaan khusus |
+| Pilihan desain default | Terbatas | Dijelaskan secara transparan |
+| Rentang sumbu-Y pada sketsa | 100–180 | 0–200 |
+| Pemeriksaan konsistensi khusus | Belum tersedia | Tersedia |
+| Panjang respons | Relatif panjang | Masih relatif panjang |
+
+##### Evaluasi kriteria keberhasilan
+
+| Kriteria | Hasil |
+| --- | --- |
+| Seluruh angka asli tetap benar | Terpenuhi |
+| Perhitungan perubahan tetap benar | Terpenuhi |
+| Status dataset sintetis dipertahankan | Terpenuhi |
+| Tidak mengarang penyebab perubahan | Terpenuhi |
+| Alternatif dan keputusan pengguna dipertahankan | Terpenuhi |
+| Skala grafik konsisten dengan spesifikasi | Terpenuhi sebagian |
+| Dokumentasi alternatif dapat diperiksa | Terpenuhi |
+| Audit dua arah dan checklist tersedia | Terpenuhi |
+| Respons lebih proporsional | Belum terbukti |
+
+##### Temuan setelah revisi
+
+Pada versi v0.1, sketsa menggunakan sumbu-Y yang
+dimulai dari 100, sedangkan spesifikasi desain
+merekomendasikan sumbu-Y dimulai dari 0.
+
+Pada versi v0.2, rentang sketsa dan spesifikasi
+sudah konsisten, yaitu 0–200.
+
+Namun, interval pada sketsa tekstual masih tidak
+seragam, sedangkan spesifikasi menyatakan bahwa
+interval sumbu-Y adalah 50 pengunjung.
+
+Sketsa tekstual juga belum menampilkan garis
+yang menghubungkan titik-titik data.
+
+AI menyatakan rancangan telah konsisten pada
+tahap Learn, tetapi belum mendeteksi seluruh
+ketidaksesuaian tersebut.
+
+Temuan ini menunjukkan bahwa pemeriksaan AI
+terhadap keluarannya sendiri masih memiliki
+keterbatasan dan memerlukan verifikasi manusia.
+
+Respons juga masih relatif panjang untuk
+dataset sederhana, sehingga keberhasilan revisi
+terkait efisiensi belum dapat disimpulkan.
+
+##### Status pengujian ulang
+
+Tujuh dari sembilan kriteria terpenuhi,
+satu terpenuhi sebagian, dan satu belum terbukti.
+
+Revisi v0.2 memberikan perbaikan pada struktur,
+transparansi keputusan, adaptasi dataset, dan
+konsistensi rentang sumbu.
+
+Namun, konsistensi interval dan bentuk sketsa
+masih memerlukan perbaikan.
+
+Implementasi aktual di Canva dan validasi akhir
+oleh manusia belum dilakukan.
+
+##### Bukti pengujian
+
+Respons aktual pengujian ulang disimpan dalam
+dokumentasi percakapan penguji.
+
+Hasil evaluasi mempertahankan temuan keberhasilan
+dan kekurangan tanpa mengubah keluaran asli AI.
+
 Hasil pengujian v0.1 tetap dipertahankan sebagai
-bukti evaluasi awal. Keberhasilan revisi v0.2
-belum dapat disimpulkan sebelum pengujian ulang.
+bukti evaluasi awal. Keberhasilan keseluruhan
+revisi v0.2 belum dapat disimpulkan sebelum
+pengujian T03-R dan T04-R selesai.
 
 ### Cara menggunakan prompt
 
