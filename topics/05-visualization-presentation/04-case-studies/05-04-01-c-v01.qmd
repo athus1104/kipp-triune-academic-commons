@@ -20,7 +20,7 @@ Case study ini dikerjakan bersama anggota peran Case Study (C) dan Leader (L/C) 
 | Obert Chandra | 09 | C | **Verifikasi manusia** infografik v0.2 terhadap paper asli; membuat v1.0 dengan S-V01 dan P-V01; mengisi tabel jejak perbaikan | Selesai |
 | Olsen Danilson Sitohang | 10 | L/C | Koordinasi Tim 10, menyusun presentasi 6–10 slide (maksimal lima menit) dari VKS dan infografik, dan TAIDA sisi presentasi | Draf |
 | Lana Dzakira Cahyadi | 10 | C | Menjalankan S-V02 dan P-V02 untuk presentasi; mencatat hasilnya | TODO |
-| Fayza Kamilia | 10 | S (pemilik S-V02) | Membantu menyusun presentasi 6–10 slide dengan tutorial S-V02 | TODO |
+| Fayza Kamilia | 10 | S (pemilik S-V02) | Membantu menyusun presentasi 6–10 slide dengan tutorial S-V02 | Selesai: S-V02 sudah direview Tim 11 dan diuji dua pengguna ([PR #26](https://github.com/azral1962/kipp-triune-academic-commons/pull/26)); menyediakan prosedur penyusunan kerangka slide TAIDA, aturan judul berbasis klaim, pembatasan kepadatan teks, serta alokasi waktu bicara 5 menit sebagai acuan kerangka presentasi. |
 | Sarah Christine R. Tambunan | 09 | S (koordinator uji) | **Uji pengguna** U01 dan U02 di luar Tim 09–10 | TODO |
 
 Artefak lain yang ditautkan dari case study ini dikerjakan oleh:
@@ -154,6 +154,12 @@ Panah berarti "menghasilkan" (dari data ke hasil ke kesimpulan). Diagram ini men
 
 Sumber data: Freeman dkk. (2014), PNAS, open access. Lisensi visual: dibuat Tim 09 untuk Triune Academic Commons. Status: v1.0 (terverifikasi manusia), bukan bukti faktual baru; semua angka berasal dari paper.
 
+## Presentasi lima menit
+
+Presentasi 7 slide (alur TAIDA, naskah di catatan pembicara): [PPTX](../../../visuals/05-visualization-presentation/presentasi-freeman-v0.1.pptx) dan [PDF](../../../visuals/05-visualization-presentation/presentasi-freeman-v0.1.pdf).
+
+Sumber data: Freeman dkk. (2014), PNAS, open access; angka diambil dari Tabel verifikasi angka di bawah. Status: v0.1, belum dilatih dengan timer dan belum direview tim lain. Draf dibantu AI dan angkanya dicocokkan manual.
+
 ## Alternatif dan keputusan
 
 ### Keputusan 1: cara membuat infografik
@@ -282,6 +288,7 @@ Presentasi 7 slide ini memakai angka yang sama dengan infografik dan Tabel verif
 - **Pengecekan:** setiap kalimat infografik dicocokkan ulang ke bagian paper sebelum v0.2; pemeriksaan ini menemukan koreksi no. 1. Verifikasi manusia atas 12 angka oleh Obert sudah selesai (lihat Tabel verifikasi angka).
 - **Data:** paper bersifat open access. Tidak ada data pribadi. Hasil wawancara dan uji pengguna hanya ditulis dengan kode anonim (R01–R05, U01–U02).
 - **Batasan:** AI cenderung meringkas temuan dengan kalimat yang lebih umum dari aslinya (misalnya "semua disiplin"). Setiap kalimat ringkasan perlu dicocokkan ke paper, bukan hanya angkanya.
+- **Presentasi:** AI generatif (Claude) membantu menyusun draf slide dan naskah presentasi; angka dan kalimat dicocokkan manual ke Tabel verifikasi angka oleh Olsen. Model dan tanggal uji prompt latihan tercatat di P-V02.
 
 ## Peer review, uji pengguna, dan refleksi
 
