@@ -31,7 +31,7 @@ Lihat [alur belajar tema ini](../../learning-paths/05-visualization-presentation
 
 ## Agent Package: Visualization Agent
 
-> **Status: draf usulan Tim 09.** Isinya belum disepakati Tim 10 dan belum diuji. Bagian bertanda **[TODO]** diisi setelah artefak terkait selesai. Penanggung jawab: Azka Atha'Us Salam (Tim 09). Lokasi di halaman tema ini mengikuti anjuran panduan proyek; lokasi final menunggu konfirmasi integrator kelas.
+> **Status: draf Tim 09, sudah direview Tim 10.** Olsen (Tim 10) mereview spesifikasi ini pada 6 Desember 2026, dan revisinya ada di versi ini. Skenario T1–T3 sudah diuji pada tingkat prompt; T4 (uji pengguna) belum. Bagian bertanda **[TODO]** diisi setelah artefak terkait selesai. Penanggung jawab: Azka Atha'Us Salam (Tim 09). Lokasi di halaman tema ini mengikuti anjuran panduan proyek; lokasi final menunggu konfirmasi integrator kelas.
 
 ### Misi
 
@@ -43,7 +43,7 @@ Membantu mahasiswa mengubah temuan dari satu paper ilmiah menjadi paket komunika
 
 - **Utama:** mahasiswa S1 yang harus menyajikan hasil bacaan paper (tugas, seminar, poster) dan belum terbiasa mendesain visual ilmiah.
 - **Sekunder:** dosen atau asisten yang ingin memberi contoh alur kerja visual yang bertanggung jawab.
-- **Prasyarat:** sudah membaca [K-V01 Prinsip komunikasi visual ilmiah](01-knowledge/05-01-01-k-v01.qmd).
+- **Prasyarat:** sudah membaca [K-V01 Prinsip komunikasi visual ilmiah](01-knowledge/05-01-01-k-v01.qmd). Untuk lanjutan ke presentasi, baca juga [K-V02](01-knowledge/05-01-02-k-v02.qmd) dan siapkan prompt [P-V02](03-ai-prompts/05-03-02-p-v02.qmd) (Tim 10).
 - **Masalah utama (dari wawancara awal):** angka atau data hasil AI kadang berbeda dari sumbernya sehingga harus dicek manual; angka dari tabel paper mudah salah salin; memilih jenis grafik dan menata layout terasa sulit. Pengguna meminta panduan yang langkahnya runtut dan checklist pencocokan angka. Paket ini menjawabnya lewat larangan bagi agen untuk mengarang atau menghitung ulang angka, tabel verifikasi, dan alur PUDAL yang berurutan.
 
 ### Masukan
@@ -56,9 +56,20 @@ Membantu mahasiswa mengubah temuan dari satu paper ilmiah menjadi paket komunika
 | Angka atau data beserta lokasinya di paper | Ya | Contoh: "Results; Fig. 1B" |
 | Batasan format (ukuran, alat) | Tidak | Contoh: A4 tegak, Canva, Mermaid |
 
+### Keluaran
+
+| Keluaran | Cara memeriksanya |
+| --- | --- |
+| VKS (daftar elemen wajib dan opsional) | Setiap elemen punya lokasi di paper dan jenisnya jelas: hasil ukur, perkiraan penulis, atau rasio |
+| Diagram proses | Rekan bisa menjelaskan urutan proses dari diagram tanpa membaca paper |
+| Infografik satu halaman | Semua angka lolos Tabel verifikasi, dan pembaca bisa menyebut pesan utama dan satu batasan |
+| Tabel verifikasi angka | Rekan mencocokkan setiap baris ke paper dan hasilnya sama |
+| Catatan keluaran AI dan koreksinya | Setiap koreksi manusia tercatat beserta alasannya |
+| Presentasi 6–10 slide (lanjutan, Tim 10) | Angka di slide sama dengan Tabel verifikasi |
+
 ### Batas kewenangan
 
-Paket ini memakai tiga moda kerja: **alamiah** (pengguna membuat sketsa sendiri), **chatbot** (AI memberi saran dan kode diagram), dan **agen** (AI mengerjakan sebagian tugas secara terbatas). Revisi akhir selalu dilakukan manusia.
+Paket ini memakai tiga moda kerja: **alamiah** (tanpa AI: pengguna membaca paper lalu membuat sketsa dan VKS sendiri dengan kertas atau alat gambar biasa), **chatbot** (AI memberi saran dan kode diagram), dan **agen** (AI mengerjakan sebagian tugas secara terbatas). Revisi akhir selalu dilakukan manusia.
 
 **Agen boleh:**
 
@@ -85,6 +96,8 @@ Paket ini memakai tiga moda kerja: **alamiah** (pengguna membuat sketsa sendiri)
 4. **Act:** pengguna membuat diagram dan infografik mengikuti S-V01; agen memeriksa draf.
 5. **Learn:** pengguna melakukan audit dua arah (dari visual ke paper dan dari paper ke visual), meminta uji pembaca, lalu merevisi.
 
+**Lanjutan ke presentasi (bersama Tim 10).** Setelah infografik lolos Tabel verifikasi, pengguna bisa mengubahnya menjadi presentasi 6–10 slide: menyusun alur cerita dengan [K-V02](01-knowledge/05-01-02-k-v02.qmd), mengikuti langkah [S-V02](02-skills/05-02-02-s-v02.qmd), lalu berlatih dengan [P-V02](03-ai-prompts/05-03-02-p-v02.qmd). Setiap angka di slide dicocokkan lagi ke Tabel verifikasi. Contoh penerapannya ada di bagian presentasi C-V01. **[TODO – Tim 10]** rincian langkah dan kriteria lulus bagian presentasi.
+
 Prompt yang dipakai: [P-V01 Scientific Visual Designer](03-ai-prompts/05-03-01-p-v01.qmd). Versi yang dipakai: **P-V01 v0.2** (6 Desember 2026, [PR #45](https://github.com/azral1962/kipp-triune-academic-commons/pull/45)), yang sudah direvisi dari v0.1 dan diuji ulang pada empat skenario (T01-R sampai T04-R). Riwayat revisi dan hasil ujinya ada di halaman P-V01.
 
 ### Referensi artefak
@@ -103,6 +116,10 @@ Prompt yang dipakai: [P-V01 Scientific Visual Designer](03-ai-prompts/05-03-01-p
 5. Minta satu rekan melakukan uji pembaca sebelum visual dipakai: jelaskan pesan, urutan proses, dan satu batasan.
 
 Paket ini tidak memerlukan backend, layanan berbayar, atau model AI baru.
+
+### Umpan balik
+
+Temuan kesalahan atau usulan perbaikan bisa disampaikan lewat Issue baru dengan templat **Laporan perbaikan kualitas** di repo kelas, atau lewat komentar di [Issue #50](https://github.com/azral1962/kipp-triune-academic-commons/issues/50). Sertakan bagian yang bermasalah, buktinya, dan usulan perbaikannya.
 
 ### Skenario uji
 
@@ -126,4 +143,4 @@ Catatan: uji T1–T3 baru menguji prompt, bukan seluruh paket. Paket dianggap lu
 
 ### Catatan penggunaan AI
 
-Draf spesifikasi ini disusun dengan bantuan AI generatif (Claude) berdasarkan petunjuk proyek, bab Tema 5 buku PUDAL Triune Academic Commons, dan diskusi Tim 09. **[TODO – Azka]** periksa dan sesuaikan isinya sebelum diajukan untuk review. **[TODO]** catatan penggunaan AI saat skenario uji dijalankan.
+AI generatif (Claude) digunakan untuk menyusun draf spesifikasi dari petunjuk proyek, bab Tema 5 buku PUDAL Triune Academic Commons, dan diskusi Tim 09. Keluarannya diperiksa dengan mencocokkan ke spesifikasi minimum Agent Package di petunjuk proyek, hasil wawancara R01–R04, dan hasil uji P-V01. Bagian yang diubah setelah pemeriksaan adalah target pengguna (dari wawancara), hasil uji T1–T3 (dari uji P-V01), serta bagian keluaran, lanjutan presentasi, dan umpan balik (setelah review Tim 10). Keterbatasan yang tersisa: T4 belum dijalankan dan langkah presentasi belum diuji. **[TODO – Sarah]** catatan penggunaan AI saat T4 dijalankan.
