@@ -40,18 +40,17 @@ Artefak lain yang ditautkan dari case study ini dikerjakan oleh:
 
 **Masalah:** visual dari paper sering terlihat meyakinkan tetapi tidak setia pada isinya. Angka disalin keliru, perkiraan penulis disajikan seolah hasil pengukuran, sumbu grafik dipotong sehingga perbedaan tampak lebih besar, dan batasan studi hilang. AI mempercepat pembuatan visual, tetapi juga dapat mengubah atau melebih-lebihkan klaim tanpa terlihat. Pembaca visual biasanya tidak membuka paper aslinya, sehingga kesalahan pada visual langsung menjadi "fakta" bagi mereka.
 
-**Bukti kebutuhan dari wawancara:** sampai 5 Desember 2026, 2 dari minimal 3 wawancara sudah dilakukan (tanpa identitas; catatan lengkap disimpan di dokumen koordinasi tim).
+**Bukti kebutuhan dari wawancara:** sampai 6 Desember 2026, 3 wawancara sudah dilakukan sehingga syarat minimal 3 responden terpenuhi (tanpa identitas; catatan lengkap disimpan di dokumen koordinasi tim).
 
 | Kode | Profil | Kesulitan utama | Pengalaman dengan AI | Bantuan yang diharapkan |
 | --- | --- | --- | --- | --- |
 | R01 | Mahasiswa Teknik Tenaga Listrik angkatan 2025; tugas besar pengolahan data kelistrikan | Mengolah data harian menjadi grafik butuh waktu lama; data harian kadang tidak konsisten | AI pernah memberi data yang berbeda dari data aslinya, sehingga harus diverifikasi dan divalidasi ulang | Panduan yang cara pakainya jelas dan langkahnya runtut |
 | R03 | Mahasiswa Teknik Industri angkatan 2025; infografik dan slide ringkasan paper | Menyaring poin utama paper, memilih jenis grafik, menata layout; pernah salah menyalin satuan/angka dari tabel paper | AI membantu merangkum, tetapi kadang terlalu umum atau mencantumkan angka/klaim yang berbeda dari teks asli | Panduan langkah demi langkah, contoh visual benar vs keliru, checklist pencocokan angka dengan paper |
+| R04 | Mahasiswa Aktuaria angkatan 2022; infografik hasil penelitian untuk tugas model linear, dengan data dari Kaggle | Menata layout infografik agar semua informasi penting masuk tanpa terlalu padat | Memakai AI untuk meringkas informasi dan merapikan susunan kalimat | Contoh visual benar vs kurang tepat, checklist, dan rekomendasi penataan, karena masukan dosen (minta lebih ringkas) dan teman (bilang sudah bagus) berbeda arah |
 
-Pola yang muncul: kedua responden pernah mendapat angka atau data dari AI yang **berbeda dari sumbernya** dan harus mengecek ulang secara manual, dan keduanya meminta **panduan langkah demi langkah**. R03 secara khusus menyebut kesalahan salin angka dari tabel paper, masalah yang langsung dijawab oleh Tabel verifikasi angka di case ini. R01 menunjukkan bahwa sebagian mahasiswa kesulitan di tahap mengolah data menjadi grafik, bukan hanya di tahap membaca paper.
+Pola yang muncul: ketiga responden meminta **panduan yang runtut**, dan R03 serta R04 sama-sama meminta **contoh visual benar vs keliru dan checklist**. R01 dan R03 pernah mendapat angka atau data dari AI yang **berbeda dari sumbernya** dan harus mengecek ulang secara manual. R03 secara khusus menyebut kesalahan salin angka dari tabel paper, masalah yang langsung dijawab oleh Tabel verifikasi angka di case ini. R01 menunjukkan bahwa sebagian mahasiswa kesulitan di tahap mengolah data menjadi grafik, bukan hanya di tahap membaca paper. R04 menunjukkan masalah lain: memilih informasi mana yang perlu masuk ke satu visual, yang dijawab case ini lewat VKS (elemen wajib vs opsional) sebelum desain dimulai.
 
 > Kutipan R03: "Paling susah pas harus milih angka mana aja yang penting dari paper terus dimasukin ke satu halaman biar tetap enak dibaca dan nggak salah kutip datanya."
-
-**[TODO – Obert, Sarah, Kafka]** minimal 1 wawancara lagi untuk memenuhi syarat 3 responden.
 
 **Kasus yang dipakai:** paper Freeman dkk. (2014), *Active learning increases student performance in science, engineering, and mathematics*, PNAS 111(23): 8410–8415, [doi:10.1073/pnas.1319030111](https://doi.org/10.1073/pnas.1319030111). Paper ini open access di [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC4060654/). Paper dipilih karena:
 
@@ -254,7 +253,7 @@ Presentasi 7 slide ini memakai angka yang sama dengan infografik dan Tabel verif
 
 **Nilai bagi komunitas:** Tabel verifikasi angka bisa dipakai ulang sebagai templat oleh siapa pun yang membuat visual dari paper.
 
-**Kualitas relasi:** case ini dikerjakan dua tim (09 dan 10) dan ditinjau tim dari tema lain. Usulan pembagian kerja dan paper dikirim ke Tim 10 pada 23 November 2026, tetapi respons baru didapat setelah grup koordinasi gabungan Tim 09–10 dibentuk pada 5 Desember 2026. Karena itu, bagian Tim 09 (VKS, diagram, infografik, verifikasi) dikerjakan lebih dulu sebagai draf, dan bagian presentasi menyusul. Pelajaran untuk tim berikutnya: buat kanal koordinasi gabungan sejak hari pertama dan catat setiap kesepakatan secara tertulis.
+**Kualitas relasi:** case ini dikerjakan dua tim (09 dan 10) dan ditinjau Tim 10 sesuai governance/team-roster.csv, oleh anggota yang tidak ikut menulis case ini. Usulan pembagian kerja dan paper dikirim ke Tim 10 pada 23 November 2026, tetapi respons baru didapat setelah grup koordinasi gabungan Tim 09–10 dibentuk pada 5 Desember 2026. Karena itu, bagian Tim 09 (VKS, diagram, infografik, verifikasi) dikerjakan lebih dulu sebagai draf, dan bagian presentasi menyusul. Pelajaran untuk tim berikutnya: buat kanal koordinasi gabungan sejak hari pertama dan catat setiap kesepakatan secara tertulis.
 
 ## Evaluasi dan tindak lanjut
 
@@ -279,15 +278,15 @@ Presentasi 7 slide ini memakai angka yang sama dengan infografik dan Tabel verif
 ## Catatan penggunaan AI dan etika
 
 - **Peran AI:** AI generatif (Claude) dipakai untuk merangkum angka dari paper, menyusun draf infografik v0.1–v0.2 dalam bentuk SVG, dan menyusun draf teks case study ini.
-- **Pengecekan:** setiap kalimat infografik dicocokkan ulang ke bagian paper sebelum v0.2; pemeriksaan ini menemukan koreksi no. 1. Verifikasi manusia penuh oleh Obert masih **[TODO]**.
+- **Pengecekan:** setiap kalimat infografik dicocokkan ulang ke bagian paper sebelum v0.2; pemeriksaan ini menemukan koreksi no. 1. Verifikasi manusia atas 12 angka oleh Obert sudah selesai (lihat Tabel verifikasi angka).
 - **Data:** paper bersifat open access. Tidak ada data pribadi. Hasil wawancara dan uji pengguna hanya ditulis dengan kode anonim (R01–R05, U01–U02).
 - **Batasan:** AI cenderung meringkas temuan dengan kalimat yang lebih umum dari aslinya (misalnya "semua disiplin"). Setiap kalimat ringkasan perlu dicocokkan ke paper, bukan hanya angkanya.
 
 ## Peer review, uji pengguna, dan refleksi
 
-- **Reviewer dari tim lain:** **[TODO – Azka]** nama reviewer dari tim tema lain (diusulkan Tim 08)
+- **Reviewer dari tim lain:** Tim 10 sesuai governance/team-roster.csv (anggota yang tidak ikut menulis case ini); **[TODO – Azka]** nama dan username GitHub reviewer
 - **Bukti uji:** Tabel verifikasi angka dan Tabel jejak perbaikan di atas; **[TODO – Sarah]** hasil uji U01 dan U02
 - **Temuan dan revisi:** **[TODO]** komentar review dan revisi yang dilakukan
-- **Tautan PR/Issue:** **[TODO – Azka]**
+- **Tautan PR/Issue:** [PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9) (case ini); terkait [PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11) (Agent Package), [PR #25](https://github.com/azral1962/kipp-triune-academic-commons/pull/25) (K-V01), dan [PR #27](https://github.com/azral1962/kipp-triune-academic-commons/pull/27) (S-V01)
 
 **Refleksi tim:** **[TODO – Azka, Obert, Olsen, Lana]** diisi bersama setelah review selesai.
