@@ -9,10 +9,10 @@ title: "AI for Visualization & Presentation"
 
 ## Target pengguna
 
-Mahasiswa S1, termasuk mahasiswa tahun pertama, yang perlu menyajikan data atau isi paper dalam bentuk grafik, infografik, atau slide, dan memakai AI untuk membantunya. Hasil wawancara (3 responden, 5 Desember 2026) menunjukkan tiga kebutuhan:
+Mahasiswa S1, termasuk mahasiswa tahun pertama, yang perlu menyajikan data atau isi paper dalam bentuk grafik, infografik, atau slide, dan memakai AI untuk membantunya. Hasil wawancara (4 responden, 5 dan 6 Desember 2026) menunjukkan tiga kebutuhan:
 
-- **Angka harus bisa dicek ke sumbernya.** Kedua responden pernah mendapat angka atau data dari AI yang berbeda dari sumber aslinya, dan satu responden pernah salah menyalin angka dari tabel paper.
-- **Panduan langkah demi langkah.** Ketiga responden meminta panduan yang cara pakainya jelas; dua di antaranya meminta contoh visual benar vs keliru dan checklist.
+- **Angka harus bisa dicek ke sumbernya.** Tiga responden pernah mendapat angka atau data dari AI yang berbeda dari sumber aslinya, dan satu responden pernah salah menyalin angka dari tabel paper. Satu responden juga meminta label yang membedakan hasil ukur langsung dari estimasi penulis.
+- **Panduan langkah demi langkah.** Keempat responden meminta panduan yang cara pakainya jelas atau checklist; dua di antaranya meminta contoh visual benar vs keliru.
 - **Memilih informasi yang masuk ke visual.** Dua responden kesulitan menentukan informasi mana yang perlu ditampilkan agar visual tidak terlalu padat, salah satunya karena masukan dosen dan teman berbeda arah.
 
 Rincian wawancara ada di [C-V01](04-case-studies/05-04-01-c-v01.qmd).
@@ -85,7 +85,7 @@ Paket ini memakai tiga moda kerja: **alamiah** (pengguna membuat sketsa sendiri)
 4. **Act:** pengguna membuat diagram dan infografik mengikuti S-V01; agen memeriksa draf.
 5. **Learn:** pengguna melakukan audit dua arah (dari visual ke paper dan dari paper ke visual), meminta uji pembaca, lalu merevisi.
 
-Prompt yang dipakai: [P-V01 Scientific Visual Designer](03-ai-prompts/05-03-01-p-v01.qmd). Versi yang dipakai: **P-V01 v0.2** (6 Desember 2026), yang sudah direvisi dari v0.1 dan diuji ulang pada empat skenario (T01-R sampai T04-R). Riwayat revisi dan hasil ujinya ada di halaman P-V01.
+Prompt yang dipakai: [P-V01 Scientific Visual Designer](03-ai-prompts/05-03-01-p-v01.qmd). Versi yang dipakai: **P-V01 v0.2** (6 Desember 2026, [PR #45](https://github.com/azral1962/kipp-triune-academic-commons/pull/45)), yang sudah direvisi dari v0.1 dan diuji ulang pada empat skenario (T01-R sampai T04-R). Riwayat revisi dan hasil ujinya ada di halaman P-V01.
 
 ### Referensi artefak
 
