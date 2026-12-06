@@ -148,11 +148,11 @@ Panah berarti "menghasilkan" (dari data ke hasil ke kesimpulan). Diagram ini men
 
 **Perbandingan rute:** rute 1 (dipilih) membangun VKS dulu, baru visual. Rute 2 langsung membuat infografik dari abstrak dengan template, lalu dicek di akhir. Rute 2 lebih cepat, tetapi kesalahan baru ketahuan setelah desain jadi dan batasan studi mudah hilang. Rute 1 dipilih karena Tema 5 mewajibkan angka berasal dari paper dan ada jejak validasi.
 
-## Infografik draf v0.2
+## Infografik v1.0
 
-![Infografik draf v0.2: tingkat kegagalan 33,8% di kuliah ceramah dan 21,8% di kelas active learning, rasio risiko 1,5, dan kenaikan nilai ujian 0,47 SD, dari meta-analisis Freeman dkk. (2014). Draf ini disusun dengan bantuan AI dan masih menunggu verifikasi manusia.](../../../visuals/05-visualization-presentation/infografik-freeman-v0.2.png){fig-alt="Infografik dua kelompok ikon 100 mahasiswa: 34 berwarna oranye di kelompok kuliah ceramah dan 22 berwarna hijau di kelompok active learning, diikuti angka 1,5 kali dan +0,47 SD serta kotak dasar data dan batasan studi." width="70%"}
+![Infografik v1.0: tingkat kegagalan 33,8% di kuliah ceramah dan 21,8% di kelas active learning, rasio risiko 1,5, dan kenaikan nilai ujian 0,47 SD, dari meta-analisis Freeman dkk. (2014). Seluruh angka telah diverifikasi secara manual terhadap naskah asli.](../../../visuals/05-visualization-presentation/infografik-freeman-v1.0.png){fig-alt="Infografik perbandingan hasil belajar dari Freeman dkk. (2014) yang menampilkan grafik batang tingkat kegagalan 33,8% pada kuliah ceramah tradisional dibandingkan 21,8% pada kelas active learning, disertai sorotan rasio risiko 1,5 kali, kenaikan nilai ujian +0,47 SD, serta kotak dasar data dan batasan studi." width="70%"}
 
-Sumber data: Freeman dkk. (2014), PNAS, open access. Lisensi visual: dibuat Tim 09 untuk Triune Academic Commons. Status: draf, bukan bukti faktual baru; semua angka berasal dari paper.
+Sumber data: Freeman dkk. (2014), PNAS, open access. Lisensi visual: dibuat Tim 09 untuk Triune Academic Commons. Status: v1.0 (terverifikasi manusia), bukan bukti faktual baru; semua angka berasal dari paper.
 
 ## Alternatif dan keputusan
 
