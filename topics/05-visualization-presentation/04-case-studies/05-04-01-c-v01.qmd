@@ -18,7 +18,7 @@ Case study ini dikerjakan bersama anggota peran Case Study (C) dan Leader (L/C) 
 | --- | --- | --- | --- | --- |
 | Azka Atha'Us Salam | 09 | L/C | Menyusun masalah, target, alternatif dan keputusan, evaluasi; membuka PR; koordinasi dengan Tim 10 | Draf |
 | Obert Chandra | 09 | C | **Verifikasi manusia** infografik v0.2 terhadap paper asli; membuat v1.0 dengan S-V01 dan P-V01; mengisi tabel jejak perbaikan | Selesai |
-| Olsen Danilson Sitohang | 10 | L/C | Presentasi 6–10 slide (maksimal lima menit) dari VKS dan infografik; TAIDA bersama | TODO |
+| Olsen Danilson Sitohang | 10 | L/C | Koordinasi Tim 10, menyusun presentasi 6–10 slide (maksimal lima menit) dari VKS dan infografik, dan TAIDA sisi presentasi | Draf |
 | Lana Dzakira Cahyadi | 10 | C | Menjalankan S-V02 dan P-V02 untuk presentasi; mencatat hasilnya | TODO |
 | Fayza Kamilia | 10 | S (pemilik S-V02) | Membantu menyusun presentasi 6–10 slide dengan tutorial S-V02 | TODO |
 | Sarah Christine R. Tambunan | 09 | S (koordinator uji) | **Uji pengguna** U01 dan U02 di luar Tim 09–10 | TODO |
@@ -236,7 +236,21 @@ Setiap angka di infografik harus muncul di tabel ini. Kolom "Dicek manusia" diis
 | **Desire** | Infografik yang setiap angkanya bisa ditunjukkan sumbernya membuat penyaji percaya diri saat ditanya |
 | **Action** | Sebelum membuat visual dari paper: (1) catat angka beserta lokasinya, (2) tandai mana perkiraan, (3) pilih visual yang tidak bisa memotong skala, (4) cocokkan setiap kalimat ke paper sebelum dibagikan |
 
-**[TODO – Olsen, Lana]** tambahkan sisi presentasi: bagaimana alur TAIDA dipakai di presentasi lima menit.
+### TAIDA di presentasi lima menit
+
+Presentasi 7 slide ini memakai angka yang sama dengan infografik dan Tabel verifikasi angka. Alurnya mengikuti TAIDA dengan perkiraan waktu bicara berikut.
+
+| TAIDA | Slide | Waktu | Yang disampaikan |
+| --- | --- | --- | --- |
+| **Target** | 1 | 0:00–0:30 | Pengguna: mahasiswa S1 yang meringkas paper menjadi visual. Kemampuan yang dituju: menyajikan temuan paper tanpa melebih-lebihkan. |
+| **Attention** | 2 | 0:30–1:00 | Satu kalimat draf AI yang terdengar wajar ("semua disiplin") ternyata melebih-lebihkan isi paper (koreksi no. 1). |
+| **Interest** | 3–4 | 1:00–3:00 | Tingkat gagal 33,8% vs 21,8%, rasio risiko 1,5, dan +0,47 SD. Ditekankan bahwa "sekitar 6%" adalah perkiraan penulis, bukan hasil ukur langsung. |
+| **Desire** | 5 | 3:00–3:40 | Batasan studi (bukan uji acak, dosen sukarela) ikut tampil, sehingga penyaji dapat menjawab pertanyaan karena setiap angka punya sumber. |
+| **Action** | 6–7 | 3:40–5:00 | Empat langkah sebelum membagikan visual, lalu ajakan menjawab lima pertanyaan uji pembaca dan memberi umpan balik lewat Issue atau PR. |
+
+**Catatan penerapan:** pembagian waktu di atas adalah rencana. **[ISI – Olsen/Lana setelah latihan]** waktu aktual, bagian yang terlalu panjang, dan perubahan yang dibuat. Jangan mengisi bagian ini sebelum latihan dilakukan.
+
+**Hubungan dengan PUDAL:** slide 2 mewakili Perceive, slide 3–4 Understand, slide 5 Decide, slide 6 Act, dan latihan serta uji pembaca mewakili Learn.
 
 **Nilai bagi komunitas:** Tabel verifikasi angka bisa dipakai ulang sebagai templat oleh siapa pun yang membuat visual dari paper.
 
@@ -259,7 +273,7 @@ Setiap angka di infografik harus muncul di tabel ini. Kolom "Dicek manusia" diis
 
 1. **[Selesai – Obert]** 12 angka sudah dicocokkan langsung ke paper Freeman dkk. (2014), kolom "Dicek manusia" terisi, infografik v1.0 selesai dibuat, dan perubahan dicatat di Tabel jejak perbaikan.
 2. **[TODO – Sarah]** Uji v1.0 ke dua mahasiswa di luar Tim 09–10 dengan lima pertanyaan uji pembaca di bagian Target. Catat jawaban dan bagian yang membingungkan.
-3. **[TODO – Lana, Olsen]** Buat presentasi 6–10 slide (maksimal lima menit) dari VKS, diagram, dan infografik dengan S-V02 dan P-V02; pastikan angkanya sama dengan Tabel verifikasi angka.
+3. **[Draf – Olsen; TODO – Lana]** Draf presentasi 7 slide sudah disusun dan angkanya dicocokkan ke Tabel verifikasi angka. Yang belum dilakukan: menjalankan S-V02 dan P-V02 untuk latihan presentasi dan mencatat hasilnya **[TODO – Lana]**, mencocokkan ulang angka setelah infografik direvisi, serta latihan lima menit dengan waktu aktual **[TODO – Olsen]**.
 4. **[TODO – Azka]** Perbarui tabel target dan evaluasi setelah langkah 1–3 selesai.
 
 ## Catatan penggunaan AI dan etika
