@@ -73,7 +73,7 @@ Pola yang muncul: keempat responden meminta **panduan yang runtut atau checklist
 
 **Kondisi eskalasi:** jika ada angka yang tidak bisa ditemukan di paper atau maknanya ambigu, angka itu tidak dipakai sampai dicek bersama (Azka dan Obert), dan bila perlu ditanyakan ke dosen.
 
-| Ukuran | Kondisi A | Target B | Hasil saat ini (v1.0) |
+| Ukuran | Kondisi A | Target B | Hasil saat ini (v1.1) |
 | --- | --- | --- | --- |
 | Angka di infografik yang punya lokasi sumber di paper | – | 100% | 100% (12 dari 12, lihat Tabel verifikasi angka) |
 | Angka yang dicek manusia ke paper asli | – | 100% | **100% (12 dari 12, lihat Tabel verifikasi angka)** |
@@ -103,7 +103,7 @@ Uji pembaca (disiapkan sebelum uji, mengikuti checklist Tema 5: pesan, urutan pr
 | [K-V02 Presentasi akademik, storytelling, dan TAIDA](../01-knowledge/05-01-02-k-v02.qmd) | Act (Tim 10) | Menyusun alur cerita presentasi |
 | [S-V02 Presentasi akademik lima menit](../02-skills/05-02-02-s-v02.qmd) | Act (Tim 10) | Mengubah infografik menjadi presentasi lima menit |
 | [P-V02 Academic Presentation Coach](../03-ai-prompts/05-03-02-p-v02.qmd) | Learn (Tim 10) | Latihan dan umpan balik presentasi |
-| [Infografik v1.0](../../../visuals/05-visualization-presentation/infografik-freeman-v1.0.png) | Act, Learn | Versi akhir yang menjadi acuan case ini dan diuji ke pembaca. Draf [v0.2](../../../visuals/05-visualization-presentation/infografik-freeman-v0.2.png) beserta sumber SVG-nya disimpan sebagai riwayat perbaikan |
+| [Infografik v1.1](../../../visuals/05-visualization-presentation/infografik-freeman-v1.1.png) | Act, Learn | Versi akhir yang menjadi acuan case ini: v1.0 yang diuji ke pembaca dengan satu kalimat Dasar Data dikoreksi (Tabel jejak no. 5). [v1.0](../../../visuals/05-visualization-presentation/infografik-freeman-v1.0.png) dan draf [v0.2](../../../visuals/05-visualization-presentation/infografik-freeman-v0.2.png) beserta sumber SVG-nya disimpan sebagai riwayat perbaikan |
 
 > Catatan: saat draf ini disusun, keenam artefak tema masih berstatus draf. Tahap Decide dan Act memakai prinsip-prinsipnya. Setelah artefak final, tahap Act diulang dengan S-V01 dan P-V01 versi final (lihat Evaluasi dan tindak lanjut).
 
@@ -150,11 +150,11 @@ Panah berarti "menghasilkan" (dari data ke hasil ke kesimpulan). Diagram ini men
 
 **Perbandingan rute:** rute 1 (dipilih) membangun VKS dulu, baru visual. Rute 2 langsung membuat infografik dari abstrak dengan template, lalu dicek di akhir. Rute 2 lebih cepat, tetapi kesalahan baru ketahuan setelah desain jadi dan batasan studi mudah hilang. Rute 1 dipilih karena Tema 5 mewajibkan angka berasal dari paper dan ada jejak validasi.
 
-## Infografik v1.0
+## Infografik v1.1
 
-![Infografik v1.0: tingkat kegagalan 33,8% di kuliah ceramah dan 21,8% di kelas active learning, rasio risiko 1,5, dan kenaikan nilai ujian 0,47 SD, dari meta-analisis Freeman dkk. (2014). Seluruh angka telah diverifikasi secara manual terhadap naskah asli.](../../../visuals/05-visualization-presentation/infografik-freeman-v1.0.png){fig-alt="Infografik perbandingan hasil belajar dari Freeman dkk. (2014) yang menampilkan grafik batang tingkat kegagalan 33,8% pada kuliah ceramah tradisional dibandingkan 21,8% pada kelas active learning, disertai sorotan rasio risiko 1,5 kali, kenaikan nilai ujian +0,47 SD, serta kotak dasar data dan batasan studi." width="70%"}
+![Infografik v1.1: tingkat kegagalan 33,8% di kuliah ceramah dan 21,8% di kelas active learning, rasio risiko 1,5, dan kenaikan nilai ujian 0,47 SD, dari meta-analisis Freeman dkk. (2014). Seluruh angka telah diverifikasi secara manual terhadap naskah asli.](../../../visuals/05-visualization-presentation/infografik-freeman-v1.1.png){fig-alt="Infografik perbandingan hasil belajar dari Freeman dkk. (2014) yang menampilkan grafik batang tingkat kegagalan 33,8% pada kuliah ceramah tradisional dibandingkan 21,8% pada kelas active learning, disertai sorotan rasio risiko 1,5 kali, kenaikan nilai ujian +0,47 SD, serta kotak dasar data dan batasan studi." width="70%"}
 
-Sumber data: Freeman dkk. (2014), PNAS, open access. Lisensi visual: dibuat Tim 09 untuk Triune Academic Commons. Status: v1.0 (terverifikasi manusia), bukan bukti faktual baru; semua angka berasal dari paper.
+Sumber data: Freeman dkk. (2014), PNAS, open access. Lisensi visual: dibuat Tim 09 untuk Triune Academic Commons. Status: v1.1 (angka terverifikasi manusia; kalimat Dasar Data dikoreksi 7 Desember 2026), bukan bukti faktual baru; semua angka berasal dari paper.
 
 ## Presentasi lima menit
 
@@ -197,8 +197,8 @@ Sumber data: Freeman dkk. (2014), PNAS, open access; angka diambil dari Tabel ve
 | **P**erceive | Membaca abstrak, lalu Results, Discussion, dan Fig. 1–3. Mencatat angka kunci beserta lokasinya | 12 angka kunci dengan lokasi sumber |
 | **U**nderstand | Memeriksa makna tiap angka dengan K-V01: mana hasil ukur, mana perkiraan, mana rasio | "6%" ditandai sebagai perkiraan; "1,5×" ditandai sebagai rasio risiko yang diturunkan dari odds ratio 1,95 |
 | **D**ecide | Membandingkan alternatif visual (lihat Alternatif dan keputusan) | Icon array untuk kegagalan; angka besar + penjelasan untuk nilai ujian |
-| **A**ct | Membuat infografik v0.1 dengan bantuan AI, lalu memeriksa ulang setiap kalimat terhadap paper | v0.1 → v0.2 → v1.0 (lihat Tabel jejak perbaikan) |
-| **L**earn | Verifikasi manusia 12 angka (Obert), pembuatan infografik v1.0, uji pembaca ke U01 dan U02 (Sarah), dan pengecekan ulang kalimat v1.0 | 12/12 angka terverifikasi; U01 dan U02 lulus uji pembaca 5/5; satu kalimat v1.0 perlu dikoreksi (Tabel jejak no. 5) |
+| **A**ct | Membuat infografik v0.1 dengan bantuan AI, lalu memeriksa ulang setiap kalimat terhadap paper | v0.1 → v0.2 → v1.0 → v1.1 (lihat Tabel jejak perbaikan) |
+| **L**earn | Verifikasi manusia 12 angka (Obert), pembuatan infografik v1.0, uji pembaca ke U01 dan U02 (Sarah), dan pengecekan ulang kalimat v1.0 | 12/12 angka terverifikasi; U01 dan U02 lulus uji pembaca 5/5; satu kalimat v1.0 dikoreksi menjadi v1.1 (Tabel jejak no. 5) |
 
 ### Tabel verifikasi angka
 
@@ -227,7 +227,7 @@ Setiap angka di infografik harus muncul di tabel ini. Kolom "Dicek manusia" diis
 | 2 | v0.1 | Keterangan "persentase asli tertulis di bawah" ambigu | Membaca ulang hasil render | Diubah menjadi "di bawah ikon" | Pembaca tahu letak angka asli |
 | 3 | v0.2 | Verifikasi manual seluruh 12 angka ke paper asli dan penyesuaian lokasi rujukan (angka 29.300 mahasiswa berada di Discussion) serta penyusunan layout final v1.0 di Canva | Pengecekan langsung ke naskah PMC4060654 (Abstract, Results, Discussion, Fig. 1–2) | Memperbarui lokasi rujukan angka #11 ke Discussion dan merapikan layout menjadi infografik v1.0 | Seluruh 12 angka dan 2 batasan studi terverifikasi akurat sebelum uji pembaca |
 | 4 | v1.0 | U02 awalnya mengira +0,47 SD dan "sekitar 6%" bermakna sama | Uji pembaca dan T4 oleh U02, 6 Desember 2026 | Infografik tidak diubah karena keduanya sudah diberi label berbeda dan U02 menjawab benar setelah membaca labelnya. Saran U02 dicatat untuk P-V01: minta pengguna mengklasifikasikan setiap angka dan larang konversi SD menjadi persen | Label "perkiraan penulis" terbukti perlu dipertahankan |
-| 5 | v1.0 | Kalimat "Besarnya efek berbeda secara signifikan antarbidang STEM" di bagian Dasar Data bertentangan dengan Results (tidak ada variasi signifikan antar disiplin). Kesalahan koreksi no. 1 muncul kembali saat layout ulang di Canva | Pengecekan ulang kalimat v1.0 oleh Azka dengan bantuan AI, 7 Desember 2026. Lima pertanyaan uji pembaca tidak menanyakan butir ini, jadi U01 dan U02 tidak menangkapnya | **[TODO – Obert]** ganti menjadi "Besar efek tidak berbeda signifikan antar disiplin STEM" dan unggah sebagai v1.1 | Klaim keliru tidak sampai ke pembaca berikutnya; pengecekan kalimat perlu diulang setiap kali layout diubah |
+| 5 | v1.0 | Kalimat "Besarnya efek berbeda secara signifikan antarbidang STEM" di bagian Dasar Data bertentangan dengan Results (tidak ada variasi signifikan antar disiplin). Kesalahan koreksi no. 1 muncul kembali saat layout ulang di Canva | Pengecekan ulang kalimat v1.0 oleh Azka dengan bantuan AI, 7 Desember 2026. Lima pertanyaan uji pembaca tidak menanyakan butir ini, jadi U01 dan U02 tidak menangkapnya | Diganti menjadi "Besar efek tidak berbeda signifikan antarbidang STEM" dan diunggah sebagai v1.1 (7 Desember 2026); kalimat dicocokkan ulang ke Results. Angka dan bagian lain tidak berubah | Klaim keliru tidak sampai ke pembaca berikutnya; pengecekan kalimat perlu diulang setiap kali layout diubah |
 
 ### Keterbatasan pengujian
 
@@ -270,13 +270,12 @@ Presentasi 7 slide ini memakai angka yang sama dengan infografik dan Tabel verif
 
 ## Evaluasi dan tindak lanjut
 
-**Status kasus saat ini: hampir selesai, menunggu dua perbaikan.** Stage 1–3 selesai: VKS, draf infografik v0.2, verifikasi manusia 12 angka, dan infografik v1.0. Stage 5 (uji pembaca) sudah dijalankan pada 6 Desember 2026: U01 dan U02 lulus 5/5. Yang tersisa: satu kalimat di v1.0 bertentangan dengan paper dan perlu dikoreksi menjadi v1.1 (Tabel jejak no. 5), dan Stage 4 (presentasi draf v0.1 dari Tim 10) belum dilatih dengan waktu aktual.
+**Status kasus saat ini: bagian infografik selesai; bagian presentasi menunggu latihan.** Stage 1–3 selesai: VKS, draf infografik v0.2, verifikasi manusia 12 angka, infografik v1.0, dan koreksi kalimat menjadi v1.1 (Tabel jejak no. 5). Stage 5 (uji pembaca) sudah dijalankan pada 6 Desember 2026: U01 dan U02 lulus 5/5. Yang tersisa: Stage 4 (presentasi draf v0.1 dari Tim 10) belum dilatih dengan waktu aktual.
 
-**Bukti hasil sementara:** 12 dari 12 angka di infografik v1.0 punya lokasi sumber di paper dan sudah dicocokkan manusia (Obert). Pemeriksaan selama v0.1–v1.0 menemukan dan memperbaiki klaim yang dilebih-lebihkan serta lokasi rujukan yang keliru (lihat Tabel jejak perbaikan). Target uji pembaca tercapai: 2 dari 2 penguji di luar tim menjawab benar 5 dari 5 pertanyaan. Pengecekan ulang setelah uji menemukan satu kalimat di v1.0 yang keliru; angkanya sendiri tidak terdampak.
+**Bukti hasil sementara:** 12 dari 12 angka di infografik v1.0 punya lokasi sumber di paper dan sudah dicocokkan manusia (Obert). Pemeriksaan selama v0.1–v1.0 menemukan dan memperbaiki klaim yang dilebih-lebihkan serta lokasi rujukan yang keliru (lihat Tabel jejak perbaikan). Target uji pembaca tercapai: 2 dari 2 penguji di luar tim menjawab benar 5 dari 5 pertanyaan. Pengecekan ulang setelah uji menemukan satu kalimat di v1.0 yang keliru dan sudah dikoreksi di v1.1; angkanya sendiri tidak terdampak.
 
 **Yang belum tercapai:**
 
-- Koreksi kalimat antardisiplin di infografik v1.0 menjadi v1.1.
 - Latihan presentasi dengan waktu aktual dan hasil penggunaan S-V02/P-V02 (draf slide sudah ada).
 - Audit dua arah oleh orang selain penyusun.
 
@@ -286,7 +285,7 @@ Presentasi 7 slide ini memakai angka yang sama dengan infografik dan Tabel verif
 2. **[Selesai – Sarah]** Uji ke dua mahasiswa di luar Tim 09–10 (U01, U02) pada 6 Desember 2026 dengan lima pertanyaan uji pembaca. Keduanya menjawab 5/5; catatan dan bukti ada di [U01](catatan-uji-T4-CaseCV01-U01.md) dan [U02](catatan-uji-T4-CaseCV01-U02.md). Versi infografik yang dibaca penguji perlu dikonfirmasi (lihat Keterbatasan pengujian).
 3. **[Draf – Olsen; TODO – Lana]** Draf presentasi 7 slide sudah disusun dan angkanya dicocokkan ke Tabel verifikasi angka. Yang belum dilakukan: menjalankan S-V02 dan P-V02 untuk latihan presentasi dan mencatat hasilnya **[TODO – Lana]**, mencocokkan ulang angka setelah infografik direvisi, serta latihan lima menit dengan waktu aktual **[TODO – Olsen]**.
 4. **[Sebagian – Azka]** Tabel target dan status evaluasi diperbarui ke v1.0 pada 7 Desember 2026 setelah review Tim 10. Baris uji pembaca dan Tabel jejak no. 4–5 diisi pada 7 Desember 2026.
-5. **[TODO – Obert]** Perbaiki kalimat Dasar Data di infografik v1.0 sesuai Tabel jejak no. 5, unggah sebagai v1.1, lalu perbarui tautan artefak.
+5. **[Selesai – Azka]** Kalimat Dasar Data dikoreksi sesuai Tabel jejak no. 5 dan diunggah sebagai v1.1; tautan artefak sudah diperbarui.
 
 ## Catatan penggunaan AI dan etika
 
