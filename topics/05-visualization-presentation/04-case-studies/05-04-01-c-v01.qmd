@@ -309,4 +309,7 @@ Presentasi 7 slide ini memakai angka yang sama dengan infografik dan Tabel verif
   | Bagian reviewer, temuan, dan revisi belum diisi | Diperbaiki: bagian ini diisi dengan nama reviewer, temuan, dan tindakannya |
 - **Tautan PR/Issue:** [PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9) (case ini); terkait [PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11) (Agent Package), [PR #25](https://github.com/azral1962/kipp-triune-academic-commons/pull/25) (K-V01), [PR #27](https://github.com/azral1962/kipp-triune-academic-commons/pull/27) (S-V01), [PR #45](https://github.com/azral1962/kipp-triune-academic-commons/pull/45) (P-V01), dan [PR #26](https://github.com/azral1962/kipp-triune-academic-commons/pull/26) (S-V02, Tim 10)
 
-**Refleksi tim:** **[TODO – Azka, Obert, Olsen, Lana]** diisi bersama setelah review selesai.
+**Refleksi tim:**
+
+- **Azka (Tim 09):** pelajaran terbesar dari case ini adalah verifikasi tidak cukup dilakukan sekali. Kalimat "semua disiplin" yang sudah dikoreksi di v0.1 muncul lagi dalam bentuk lain saat layout ulang di Canva, dan uji pembaca tidak menangkapnya karena pertanyaannya tidak menyentuh kalimat itu. Ke depan, setiap perubahan desain harus diikuti pengecekan ulang seluruh kalimat, bukan hanya angkanya. Koordinasi dengan Tim 10 juga baru lancar setelah grup gabungan dibuat, jadi kanal bersama sebaiknya dibuat sejak hari pertama.
+- **[TODO – Obert, Olsen, Lana]** refleksi masing-masing.
