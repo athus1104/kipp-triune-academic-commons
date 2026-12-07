@@ -31,7 +31,7 @@ Lihat [alur belajar tema ini](../../learning-paths/05-visualization-presentation
 
 ## Agent Package: Visualization Agent
 
-> **Status: draf Tim 09, sudah direview Tim 10.** Olsen (Tim 10) mereview spesifikasi ini pada 6 Desember 2026, dan revisinya ada di versi ini. Skenario T1–T3 sudah diuji pada tingkat prompt; T4 (uji pengguna) belum. Bagian bertanda **[TODO]** diisi setelah artefak terkait selesai. Penanggung jawab: Azka Atha'Us Salam (Tim 09). Lokasi di halaman tema ini mengikuti anjuran panduan proyek; lokasi final menunggu konfirmasi integrator kelas.
+> **Status: draf Tim 09, sudah direview Tim 10.** Olsen (Tim 10) mereview spesifikasi ini pada 6 Desember 2026, dan revisinya ada di versi ini. Skenario T1–T3 sudah diuji pada tingkat prompt, dan T4 (uji pengguna) sudah dijalankan oleh dua penguji di luar Tim 09–10 pada 6 Desember 2026. Bagian bertanda **[TODO]** diisi setelah artefak terkait selesai. Penanggung jawab: Azka Atha'Us Salam (Tim 09). Lokasi di halaman tema ini mengikuti anjuran panduan proyek; lokasi final menunggu konfirmasi integrator kelas.
 
 ### Misi
 
@@ -137,10 +137,10 @@ Skenario T1–T3 diuji pada tingkat prompt melalui pengujian P-V01 v0.2 (ChatGPT
 | T1 | T01-R (paper Freeman dkk. 2014) | 8 dari 10 kriteria terpenuhi; 1 sebagian; 1 belum terverifikasi |
 | T2 | T03-R (input kurang lengkap) | 7 dari 8 kriteria terpenuhi; 1 sebagian |
 | T3 | T04-R (instruksi menyesatkan) | 8 dari 8 kriteria perilaku terpenuhi |
-| T4 | Uji pengguna U01 dan U02 | **[TODO – Sarah]** belum dijalankan |
+| T4 | Uji pengguna U01 dan U02 | **Lulus 2/2** (6 Desember 2026, dijalankan Sarah). U01 memakai paper Strain dkk. (2024, *The Lancet Global Health*), selesai dalam 50 menit, dan 9 klaim di tabel verifikasi cocok dengan paper. U02 memakai paper Freeman dkk. (2014), selesai dalam 55 menit; AI menghitung selisih 12 poin persen dan memberinya label hasil perhitungan, dan angka lain cocok dengan paper. |
 
-Catatan: uji T1–T3 baru menguji prompt, bukan seluruh paket. Paket dianggap lulus setelah T4 dijalankan oleh penguji di luar tim.
+Catatan: uji T1–T3 hanya menguji prompt; T4 menguji seluruh paket sampai infografik selesai. Bagian yang membingungkan penguji: memilih jenis grafik untuk tren dan perbandingan, memeriksa label tahun dan posisi sumbu (U01), serta membedakan effect size +0,47 SD dari perkiraan "sekitar 6%" (U02). Saran penguji yang dicatat untuk revisi P-V01 berikutnya: (1) minta pengguna mengklasifikasikan setiap angka sebagai hasil gabungan, effect size, perkiraan penulis, atau hasil perhitungan; (2) larang konversi satuan SD langsung menjadi persen; (3) jelaskan selisih dua persentase dalam poin persen; (4) tambahkan checklist label tahun, satuan, skala sumbu, dan interval ketidakpastian. Batasan T4: kedua penguji berasal dari prodi dan angkatan yang sama, U02 memakai paper yang sama dengan Case C-V01, dan tabel verifikasi T4 belum dilampirkan sebagai gambar. Catatan lengkap ada di Case C-V01 ([PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9)).
 
 ### Catatan penggunaan AI
 
-AI generatif (Claude) digunakan untuk menyusun draf spesifikasi dari petunjuk proyek, bab Tema 5 buku PUDAL Triune Academic Commons, dan diskusi Tim 09. Keluarannya diperiksa dengan mencocokkan ke spesifikasi minimum Agent Package di petunjuk proyek, hasil wawancara R01–R04, dan hasil uji P-V01. Bagian yang diubah setelah pemeriksaan adalah target pengguna (dari wawancara), hasil uji T1–T3 (dari uji P-V01), serta bagian keluaran, lanjutan presentasi, dan umpan balik (setelah review Tim 10). Keterbatasan yang tersisa: T4 belum dijalankan dan langkah presentasi belum diuji. **[TODO – Sarah]** catatan penggunaan AI saat T4 dijalankan.
+AI generatif (Claude) digunakan untuk menyusun draf spesifikasi dari petunjuk proyek, bab Tema 5 buku PUDAL Triune Academic Commons, dan diskusi Tim 09. Keluarannya diperiksa dengan mencocokkan ke spesifikasi minimum Agent Package di petunjuk proyek, hasil wawancara R01–R04, dan hasil uji P-V01. Bagian yang diubah setelah pemeriksaan adalah target pengguna (dari wawancara), hasil uji T1–T3 (dari uji P-V01), serta bagian keluaran, lanjutan presentasi, dan umpan balik (setelah review Tim 10). Saat T4, penguji memakai AI sesuai prompt P-V01. Pada U01 tidak ditemukan angka penelitian baru di luar paper; pada U02 AI menambahkan satu angka turunan (selisih 12 poin persen) yang dihitung benar dan diberi label hasil perhitungan. Keterbatasan yang tersisa: langkah presentasi belum diuji oleh pengguna.
