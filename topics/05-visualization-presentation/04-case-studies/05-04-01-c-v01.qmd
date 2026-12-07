@@ -73,7 +73,7 @@ Pola yang muncul: keempat responden meminta **panduan yang runtut atau checklist
 
 **Kondisi eskalasi:** jika ada angka yang tidak bisa ditemukan di paper atau maknanya ambigu, angka itu tidak dipakai sampai dicek bersama (Azka dan Obert), dan bila perlu ditanyakan ke dosen.
 
-| Ukuran | Kondisi A | Target B | Hasil saat ini (v0.2) |
+| Ukuran | Kondisi A | Target B | Hasil saat ini (v1.0) |
 | --- | --- | --- | --- |
 | Angka di infografik yang punya lokasi sumber di paper | – | 100% | 100% (12 dari 12, lihat Tabel verifikasi angka) |
 | Angka yang dicek manusia ke paper asli | – | 100% | **100% (12 dari 12, lihat Tabel verifikasi angka)** |
@@ -101,7 +101,7 @@ Uji pembaca (disiapkan sebelum uji, mengikuti checklist Tema 5: pesan, urutan pr
 | [K-V02 Presentasi akademik, storytelling, dan TAIDA](../01-knowledge/05-01-02-k-v02.qmd) | Act (Tim 10) | Menyusun alur cerita presentasi |
 | [S-V02 Presentasi akademik lima menit](../02-skills/05-02-02-s-v02.qmd) | Act (Tim 10) | Mengubah infografik menjadi presentasi lima menit |
 | [P-V02 Academic Presentation Coach](../03-ai-prompts/05-03-02-p-v02.qmd) | Learn (Tim 10) | Latihan dan umpan balik presentasi |
-| [Infografik v0.2](../../../visuals/05-visualization-presentation/infografik-freeman-v0.2.png) dan sumber SVG-nya | Act | Visual yang diuji di case ini |
+| [Infografik v1.0](../../../visuals/05-visualization-presentation/infografik-freeman-v1.0.png) | Act, Learn | Versi akhir yang menjadi acuan case ini dan diuji ke pembaca. Draf [v0.2](../../../visuals/05-visualization-presentation/infografik-freeman-v0.2.png) beserta sumber SVG-nya disimpan sebagai riwayat perbaikan |
 
 > Catatan: saat draf ini disusun, keenam artefak tema masih berstatus draf. Tahap Decide dan Act memakai prinsip-prinsipnya. Setelah artefak final, tahap Act diulang dengan S-V01 dan P-V01 versi final (lihat Evaluasi dan tindak lanjut).
 
@@ -195,7 +195,7 @@ Sumber data: Freeman dkk. (2014), PNAS, open access; angka diambil dari Tabel ve
 | **P**erceive | Membaca abstrak, lalu Results, Discussion, dan Fig. 1–3. Mencatat angka kunci beserta lokasinya | 12 angka kunci dengan lokasi sumber |
 | **U**nderstand | Memeriksa makna tiap angka dengan K-V01: mana hasil ukur, mana perkiraan, mana rasio | "6%" ditandai sebagai perkiraan; "1,5×" ditandai sebagai rasio risiko yang diturunkan dari odds ratio 1,95 |
 | **D**ecide | Membandingkan alternatif visual (lihat Alternatif dan keputusan) | Icon array untuk kegagalan; angka besar + penjelasan untuk nilai ujian |
-| **A**ct | Membuat infografik v0.1 dengan bantuan AI, lalu memeriksa ulang setiap kalimat terhadap paper | v0.1 → v0.2 (lihat Tabel jejak perbaikan) |
+| **A**ct | Membuat infografik v0.1 dengan bantuan AI, lalu memeriksa ulang setiap kalimat terhadap paper | v0.1 → v0.2 → v1.0 (lihat Tabel jejak perbaikan) |
 | **L**earn | Verifikasi manusia 12 angka (Obert) dan pembuatan infografik v1.0; **[TODO – Sarah]** uji ke U01 dan U02 | 12/12 angka terverifikasi dan infografik v1.0 selesai; hasil uji pembaca menunggu U01/U02 |
 
 ### Tabel verifikasi angka
@@ -224,7 +224,7 @@ Setiap angka di infografik harus muncul di tabel ini. Kolom "Dicek manusia" diis
 | 1 | v0.1 | Kalimat "Efek terlihat di semua disiplin STEM yang diteliti" melebih-lebihkan isi paper | Mencocokkan kalimat dengan Results: paper menyatakan tidak ada variasi signifikan antar disiplin, dan efek signifikan pada disiplin dengan lebih dari 10 eksperimen | Diganti menjadi "Besar efek tidak berbeda signifikan antar disiplin STEM" | Klaim di infografik sesuai dengan yang benar-benar diuji paper |
 | 2 | v0.1 | Keterangan "persentase asli tertulis di bawah" ambigu | Membaca ulang hasil render | Diubah menjadi "di bawah ikon" | Pembaca tahu letak angka asli |
 | 3 | v0.2 | Verifikasi manual seluruh 12 angka ke paper asli dan penyesuaian lokasi rujukan (angka 29.300 mahasiswa berada di Discussion) serta penyusunan layout final v1.0 di Canva | Pengecekan langsung ke naskah PMC4060654 (Abstract, Results, Discussion, Fig. 1–2) | Memperbarui lokasi rujukan angka #11 ke Discussion dan merapikan layout menjadi infografik v1.0 | Seluruh 12 angka dan 2 batasan studi terverifikasi akurat sebelum uji pembaca |
-| 4 | v0.2 | **[TODO – Sarah]** temuan uji pengguna U01/U02 | | | |
+| 4 | v1.0 | **[TODO – Sarah]** temuan uji pengguna U01/U02 | | | |
 
 ### Keterbatasan pengujian
 
@@ -264,15 +264,14 @@ Presentasi 7 slide ini memakai angka yang sama dengan infografik dan Tabel verif
 
 ## Evaluasi dan tindak lanjut
 
-**Status kasus saat ini: belum dapat dinilai.** Stage 1–3 selesai (VKS, infografik v0.2, verifikasi manusia 12 angka); stage 4–5 (presentasi dan uji pembaca) belum dijalankan.
+**Status kasus saat ini: belum dapat dinilai.** Stage 1–3 selesai: VKS, draf infografik v0.2, verifikasi manusia 12 angka, dan infografik v1.0 sebagai versi akhir. Stage 4 (presentasi) sudah berupa draf slide v0.1 dari Tim 10, tetapi belum dilatih dengan waktu aktual. Stage 5 (uji pembaca) belum dijalankan.
 
-**Bukti hasil sementara:** 12 dari 12 angka di infografik v0.2 sudah punya lokasi sumber, dan pemeriksaan ulang menemukan satu klaim yang dilebih-lebihkan (koreksi no. 1). Target yang melibatkan verifikasi manusia dan uji pengguna belum tercapai.
+**Bukti hasil sementara:** 12 dari 12 angka di infografik v1.0 punya lokasi sumber di paper dan sudah dicocokkan manusia (Obert). Pemeriksaan selama v0.1–v1.0 menemukan dan memperbaiki klaim yang dilebih-lebihkan serta lokasi rujukan yang keliru (lihat Tabel jejak perbaikan). Target yang melibatkan uji pembaca di luar tim belum tercapai.
 
 **Yang belum tercapai:**
 
-- Verifikasi manusia atas 12 angka.
 - Uji pengguna dengan U01 dan U02.
-- Bagian presentasi dari Tim 10.
+- Latihan presentasi dengan waktu aktual dan hasil penggunaan S-V02/P-V02 (draf slide sudah ada).
 - Audit dua arah oleh orang selain penyusun.
 
 **Tindak lanjut:**
@@ -280,7 +279,7 @@ Presentasi 7 slide ini memakai angka yang sama dengan infografik dan Tabel verif
 1. **[Selesai – Obert]** 12 angka sudah dicocokkan langsung ke paper Freeman dkk. (2014), kolom "Dicek manusia" terisi, infografik v1.0 selesai dibuat, dan perubahan dicatat di Tabel jejak perbaikan.
 2. **[TODO – Sarah]** Uji v1.0 ke dua mahasiswa di luar Tim 09–10 dengan lima pertanyaan uji pembaca di bagian Target. Catat jawaban dan bagian yang membingungkan.
 3. **[Draf – Olsen; TODO – Lana]** Draf presentasi 7 slide sudah disusun dan angkanya dicocokkan ke Tabel verifikasi angka. Yang belum dilakukan: menjalankan S-V02 dan P-V02 untuk latihan presentasi dan mencatat hasilnya **[TODO – Lana]**, mencocokkan ulang angka setelah infografik direvisi, serta latihan lima menit dengan waktu aktual **[TODO – Olsen]**.
-4. **[TODO – Azka]** Perbarui tabel target dan evaluasi setelah langkah 1–3 selesai.
+4. **[Sebagian – Azka]** Tabel target dan status evaluasi diperbarui ke v1.0 pada 7 Desember 2026 setelah review Tim 10. Baris uji pembaca diisi setelah langkah 2 selesai.
 
 ## Catatan penggunaan AI dan etika
 
@@ -292,9 +291,16 @@ Presentasi 7 slide ini memakai angka yang sama dengan infografik dan Tabel verif
 
 ## Peer review, uji pengguna, dan refleksi
 
-- **Reviewer dari tim lain:** Tim 10 sesuai governance/team-roster.csv (anggota yang tidak ikut menulis case ini); **[TODO – Azka]** nama dan username GitHub reviewer
+- **Reviewer dari tim lain:** Jevon Cleverivello Aritonang (Tim 10, [@jevoncleverr](https://github.com/jevoncleverr)), anggota Tim 10 yang tidak ikut menulis case ini, sesuai governance/team-roster.csv. Review diberikan 7 Desember 2026 dengan status *changes requested*.
 - **Bukti uji:** Tabel verifikasi angka dan Tabel jejak perbaikan di atas; **[TODO – Sarah]** hasil uji U01 dan U02
-- **Temuan dan revisi:** **[TODO]** komentar review dan revisi yang dilakukan
+- **Temuan dan revisi:**
+
+  | Temuan reviewer | Tindakan |
+  | --- | --- |
+  | Bagian "Yang belum tercapai" masih mencantumkan verifikasi 12 angka, padahal tabel verifikasi dan tindak lanjut menyatakan sudah selesai | Diperbaiki: butir itu dihapus dan status evaluasi diselaraskan |
+  | Beberapa bagian masih menyebut v0.2 sebagai hasil saat ini atau artefak yang diuji | Diperbaiki: tabel target, daftar artefak, dan status evaluasi kini menunjuk v1.0 sebagai acuan akhir; v0.2 hanya disebut sebagai riwayat |
+  | Uji U01 dan U02 masih TODO | Dipertahankan sebagai TODO sampai uji benar-benar dilakukan, sesuai saran reviewer |
+  | Bagian reviewer, temuan, dan revisi belum diisi | Diperbaiki: bagian ini diisi dengan nama reviewer, temuan, dan tindakannya |
 - **Tautan PR/Issue:** [PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9) (case ini); terkait [PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11) (Agent Package), [PR #25](https://github.com/azral1962/kipp-triune-academic-commons/pull/25) (K-V01), [PR #27](https://github.com/azral1962/kipp-triune-academic-commons/pull/27) (S-V01), [PR #45](https://github.com/azral1962/kipp-triune-academic-commons/pull/45) (P-V01), dan [PR #26](https://github.com/azral1962/kipp-triune-academic-commons/pull/26) (S-V02, Tim 10)
 
 **Refleksi tim:** **[TODO – Azka, Obert, Olsen, Lana]** diisi bersama setelah review selesai.
