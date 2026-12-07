@@ -30,7 +30,7 @@ Setelah menyelesaikan tutorial ini, pengguna dapat:
 
 **Prasyarat pengetahuan**
 
-- Memahami TAIDA. Ringkasan singkat (materi lengkap ada di Knowledge **05.01.02 Presentasi akademik, storytelling, dan TAIDA** *[tautan ditambahkan setelah artefak tersebut selesai]*):
+- Memahami TAIDA. Ringkasan singkat (materi lengkap ada di Knowledge **05.01.02 Presentasi akademik, storytelling, dan TAIDA** [PR #56 Tim 10](https://github.com/azral1962/kipp-triune-academic-commons/pull/56)):
 
   | Tahap | Pertanyaan untuk presentasi | Porsi waktu (±5 menit) |
   |---|---|---|
@@ -51,7 +51,7 @@ Setelah menyelesaikan tutorial ini, pengguna dapat:
 | Google Slides / Canva / PowerPoint | Membuat slide | - |
 | Asisten AI percakapan (mis. ChatGPT, Gemini, Claude) | Umpan balik kerangka & naskah, simulasi tanya-jawab | Catat nama model dan tanggal uji karena keluaran bisa berbeda |
 | Timer & perekam suara/video (HP) | Mengukur durasi dan merekam latihan | - |
-| Prompt *Academic Presentation Coach* (Prompt **05.03.02**) | Prompt pelatih yang dipakai di Langkah 5 | Disusun Muhammad Aquilla Arizqy (Tim 10) |
+| Prompt *Academic Presentation Coach* (Prompt **05.03.02**, [PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59)) | Prompt pelatih yang dipakai di Langkah 5 | Disusun Muhammad Aquilla Arizqy (Tim 10) |
 
 **Data yang digunakan:** gunakan paper yang terbuka/legal diakses atau tugas milik sendiri. **Jangan** menempelkan data pribadi, data responden, naskah yang belum dipublikasikan milik orang lain, atau dokumen berhak cipta utuh ke AI. Cukup tempelkan abstrak atau ringkasan buatan sendiri. Pengecualian: PDF paper *open access* berlisensi terbuka (mis. Creative Commons) boleh dilampirkan utuh.
 
@@ -90,7 +90,7 @@ Aturan praktis:
 
 ### Langkah 5: Uji rancangan Anda dengan AI (15 menit)
 
-Gunakan prompt *Academic Presentation Coach* di bawah (disusun Muhammad Aquilla Arizqy; versi lengkap: Prompt **05.03.02**). Sebelum mengirim:
+Gunakan prompt *Academic Presentation Coach* di bawah (disusun Muhammad Aquilla Arizqy; versi lengkap: Prompt **05.03.02**, [PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59)). Sebelum mengirim:
 
 - Isi **semua** tanda kurung siku, termasuk durasi (misalnya : 5 menit) dan profil audiens dari Langkah 1.
 - Isi *Masukan Sumber* dengan ringkasan buatan sendiri dari paper, bukan teks paper utuh, dan tanpa data pribadi. Kalau paper berlisensi terbuka (*open access*, mis. Creative Commons), PDF-nya boleh dilampirkan; paper berbayar atau berhak cipta tidak boleh dilampirkan utuh. Walau PDF dilampirkan, *Masukan Sumber* tetap harus diisi: PDF dipakai AI untuk mencocokkan, bukan untuk menambah fakta baru.
@@ -292,7 +292,7 @@ Contoh ini memakai artikel *open access* (lisensi Creative Commons Attribution) 
 
 ## Peer review, uji pengguna, dan refleksi
 
-- Reviewer dari tim lain: Pelangi Putri Sanyoto (Tim 11, 06.03.01), lewat review di PR #26 (https://github.com/azral1962/kipp-triune-academic-commons/pull/26).
+- Reviewer dari tim lain: Pelangi Putri Sanyoto (Tim 11, 06.03.01). Review dan balasan revisi ada di [komentar PR #26](https://github.com/azral1962/kipp-triune-academic-commons/pull/26#issuecomment-7455247980). Setelah revisi, reviewer memberi [Approve](https://github.com/azral1962/kipp-triune-academic-commons/pull/26#pullrequestreview-6209890709) pada 6 Desember 2026 (tercatat GitHub sebagai *recommended approval*, karena reviewer tidak memiliki akses tulis ke repositori).
 - Bukti uji: Penguji A (U01), mahasiswa Sistem dan Teknologi Informasi semester 3, Tim 09 (di luar Tim 10), 6 Desember 2026. Bahan: Rabaani & Indriyani (2024), *Pengaruh Penggunaan Media Sosial terhadap Prestasi Akademik Mahasiswa*. Penguji menyelesaikan Langkah 1-9. Waktu per langkah tidak dicatat; Langkah 5 sekitar 7 menit (12.17-12.24); presentasi sekitar 4-5 menit; keyakinan memakai tutorial lagi 4 dari 5. Tidak ada langkah yang membingungkan, dan AI menemukan ketidakkonsistenan di paper sumber.
     - Penguji B (U02), anonim, di luar Tim 10. Hasilnya sangat mirip dengan Penguji A. Perbedaannya ada di latihan: percobaan pertama berdurasi sekitar 7 menit (melebihi batas 5:00), lalu penguji menulis ulang naskah dan mencapai sekitar 4 menit 55 detik.
 - Temuan dan revisi:
@@ -300,6 +300,6 @@ Contoh ini memakai artikel *open access* (lisensi Creative Commons Attribution) 
     - Review Tim 11: deskriptor rubrik masih subjektif, dan kriteria akurasi belum membedakan klaim tanpa rujukan dari klaim yang salah. **Direvisi:** semua kriteria diberi indikator terukur (jumlah kata, jumlah slide yang melanggar, selisih durasi), dan skor 1 pada akurasi dikhususkan untuk klaim yang faktualnya salah.
     - Uji pengguna: penguji melampirkan PDF paper utuh di Langkah 5, berbeda dari panduan yang meminta ringkasan buatan sendiri. **Direvisi:** Langkah 5 dan bagian Data yang digunakan kini membolehkan melampirkan PDF paper *open access* berlisensi terbuka, dengan *Masukan Sumber* tetap wajib diisi.
     - Uji pengguna: saran menambah panduan untuk menangani ketidakkonsistenan di dalam paper sumber. **Direvisi:** ditambahkan baris di tabel Troubleshooting tentang cara menangani kesalahan atau ketidakkonsistenan di paper sumber.
-- Tautan PR/Issue: https://github.com/azral1962/kipp-triune-academic-commons/pull/26
+- Tautan PR/Issue: [PR #26](https://github.com/azral1962/kipp-triune-academic-commons/pull/26). Issue: [ISI nomor Issue, bila ada].
 
-> **Status DRAFT:** sudah direview Tim 11 dan diuji dua pengguna di luar Tim 10. Seluruh temuan sudah direvisi 
+> **Status DRAFT:** sudah direview dan di-Approve Tim 11, serta diuji dua pengguna di luar Tim 10. Seluruh temuan sudah direvisi; menunggu pemeriksaan koordinator dan merge sebelum status diubah.
