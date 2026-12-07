@@ -18,8 +18,8 @@ Case study ini dikerjakan bersama anggota peran Case Study (C) dan Leader (L/C) 
 | --- | --- | --- | --- | --- |
 | Azka Atha'Us Salam | 09 | L/C | Menyusun masalah, target, alternatif dan keputusan, evaluasi; membuka PR; koordinasi dengan Tim 10 | Draf |
 | Obert Chandra | 09 | C | **Verifikasi manusia** infografik v0.2 terhadap paper asli; membuat v1.0 dengan S-V01 dan P-V01; mengisi tabel jejak perbaikan | Selesai |
-| Olsen Danilson Sitohang | 10 | L/C | Koordinasi Tim 10, menyusun presentasi 6–10 slide (maksimal lima menit) dari VKS dan infografik, dan TAIDA sisi presentasi | Draf |
-| Lana Dzakira Cahyadi | 10 | C | Menjalankan S-V02 dan P-V02 untuk presentasi; mencatat hasilnya | TODO |
+| Olsen Danilson Sitohang | 10 | L/C | Koordinasi Tim 10, menyusun presentasi 6–10 slide (maksimal lima menit) dari VKS dan infografik, dan TAIDA sisi presentasi | Selesai: mengoordinasikan seluruh artefak Tim 10 pada Tema 05 (termasuk finalisasi uji dan review `P-V02` pada [PR #59](https://github.com/azral1962/kipp-triune-academic-commons/pull/59)); menyusun presentasi 7 slide (`presentasi-freeman-v0.1.pptx` dan `.pdf`) beserta naskah pembicara 347 kata berbasis alur TAIDA dari VKS dan infografik; memverifikasi kecocokan 12/12 angka presentasi terhadap Tabel verifikasi angka (100% selaras); serta mendampingi penerapan `S-V02` dan `P-V02` untuk evaluasi presentasi. |
+| Lana Dzakira Cahyadi | 10 | C | Menjalankan S-V02 dan P-V02 untuk presentasi; mencatat hasilnya | Selesai: mengevaluasi hasil uji `S-V02` dan `P-V02` (T1–T3 pada Gemini Neon, 6 Desember 2026), mencocokkan 12/12 angka naskah presentasi ke Tabel verifikasi angka (100% selaras), serta mencatat hasil latihan pembacaan berwaktu dengan durasi aktual **04:42** ($\le$ 5:00), dengan bantuan Olsen Danilson Sitohang. |
 | Fayza Kamilia | 10 | S (pemilik S-V02) | Membantu menyusun presentasi 6–10 slide dengan tutorial S-V02 | Selesai: S-V02 sudah direview Tim 11 dan diuji dua pengguna ([PR #26](https://github.com/azral1962/kipp-triune-academic-commons/pull/26)); menyediakan prosedur penyusunan kerangka slide TAIDA, aturan judul berbasis klaim, pembatasan kepadatan teks, serta alokasi waktu bicara 5 menit sebagai acuan kerangka presentasi. |
 | Sarah Christine R. Tambunan | 09 | S (koordinator uji) | **Uji pengguna** U01 dan U02 di luar Tim 09–10 | Selesai: uji pembaca Case dan T4 Agent Package dengan U01 dan U02 (6 Desember 2026) |
 
@@ -81,7 +81,7 @@ Pola yang muncul: keempat responden meminta **panduan yang runtut atau checklist
 | Batasan studi tercantum di visual | Tidak ada | ≥ 2 butir | 2 butir |
 | Elemen paper yang dipetakan di VKS dengan bukti sumber | – | 100% | 8 dari 8 (lihat VKS) |
 | Penguji di luar tim menjawab benar ≥ 4 dari 5 pertanyaan uji pembaca | – | 2 dari 2 penguji | **2 dari 2 penguji (U01 5/5, U02 5/5)** |
-| Presentasi lima menit memakai angka yang sama dengan infografik | – | 100% | **[TODO – Lana]** |
+| Presentasi lima menit memakai angka yang sama dengan infografik | – | 100% | **100% (12 dari 12 tercocokkan antara naskah deck dan Tabel verifikasi angka: 225; 158; 67; 33,8%; 21,8%; 1,5×; 1,95; 55%; +0,47 SD; ±6%; 29.300; tidak berbeda signifikan antar disiplin)** |
 
 Uji pembaca (disiapkan sebelum uji, mengikuti checklist Tema 5: pesan, urutan proses, dan satu batas kesimpulan):
 
@@ -260,7 +260,7 @@ Presentasi 7 slide ini memakai angka yang sama dengan infografik dan Tabel verif
 | **Desire** | 5 | 3:00–3:40 | Batasan studi (bukan uji acak, dosen sukarela) ikut tampil, sehingga penyaji dapat menjawab pertanyaan karena setiap angka punya sumber. |
 | **Action** | 6–7 | 3:40–5:00 | Empat langkah sebelum membagikan visual, lalu ajakan menjawab lima pertanyaan uji pembaca dan memberi umpan balik lewat Issue atau PR. |
 
-**Catatan penerapan:** pembagian waktu di atas adalah rencana. **[ISI – Olsen/Lana setelah latihan]** waktu aktual, bagian yang terlalu panjang, dan perubahan yang dibuat. Jangan mengisi bagian ini sebelum latihan dilakukan.
+**Catatan penerapan:** pembagian waktu di atas adalah rencana. Berdasarkan latihan pembacaan naskah 7 slide (347 kata, di bawah batas maksimal 650 kata pada `S-V02`), waktu aktual tercatat **[04:42]** (target $\le$ 5:00 tercapai). Perbandingan dengan keluaran `P-V02` (Langkah 5 `S-V02`, skenario T1 pada Gemini Neon) menghasilkan beberapa penyesuaian: (1) memecah tahap *Action* menjadi dua slide (Slide 6 berisi 4 langkah verifikasi visual dan Slide 7 berisi 5 pertanyaan uji pembaca beserta ajakan umpan balik) agar tidak hanya memuat batasan studi seperti keluaran mentah AI; (2) mempertahankan konteks pembulatan ikon (`~34` dan `~22` dari 100) disertai persentase asli (`33,8%` vs `21,8%`) serta label eksplisit bahwa `~6%` adalah perkiraan penulis; dan (3) memangkas ilustrasi tambahan dari skrip AI (seperti *"seratus menit penuh"* dan *"uji heterogenitas"*) sehingga seluruh 12 angka di naskah 100% selaras dengan Tabel verifikasi angka.
 
 **Hubungan dengan PUDAL:** slide 2 mewakili Perceive, slide 3–4 Understand, slide 5 Decide, slide 6 Act, dan latihan serta uji pembaca mewakili Learn.
 
@@ -283,7 +283,7 @@ Presentasi 7 slide ini memakai angka yang sama dengan infografik dan Tabel verif
 
 1. **[Selesai – Obert]** 12 angka sudah dicocokkan langsung ke paper Freeman dkk. (2014), kolom "Dicek manusia" terisi, infografik v1.0 selesai dibuat, dan perubahan dicatat di Tabel jejak perbaikan.
 2. **[Selesai – Sarah]** Uji ke dua mahasiswa di luar Tim 09–10 (U01, U02) pada 6 Desember 2026 dengan lima pertanyaan uji pembaca. Keduanya menjawab 5/5; catatan dan bukti ada di [U01](catatan-uji-T4-CaseCV01-U01.md) dan [U02](catatan-uji-T4-CaseCV01-U02.md). Versi infografik yang dibaca penguji perlu dikonfirmasi (lihat Keterbatasan pengujian).
-3. **[Draf – Olsen; TODO – Lana]** Draf presentasi 7 slide sudah disusun dan angkanya dicocokkan ke Tabel verifikasi angka. Yang belum dilakukan: menjalankan S-V02 dan P-V02 untuk latihan presentasi dan mencatat hasilnya **[TODO – Lana]**, mencocokkan ulang angka setelah infografik direvisi, serta latihan lima menit dengan waktu aktual **[TODO – Olsen]**.
+3. **[Selesai – Olsen & Lana]** Draf presentasi 7 slide (`presentasi-freeman-v0.1.pptx` dan `.pdf`) beserta naskah pembicara 347 kata telah disusun oleh Olsen Danilson Sitohang berdasarkan alur TAIDA. Lana Dzakira Cahyadi (dengan bantuan Olsen Danilson Sitohang) telah mengevaluasi hasil uji `S-V02` dan `P-V02` (T1–T3 pada Gemini Neon, 6 Desember 2026), mencocokkan 12/12 angka naskah terhadap Tabel verifikasi angka (100% selaras), serta mencatat hasil latihan pembacaan berwaktu dengan durasi aktual **04:42** ($\le$ 5:00).
 4. **[Sebagian – Azka]** Tabel target dan status evaluasi diperbarui ke v1.0 pada 7 Desember 2026 setelah review Tim 10. Baris uji pembaca dan Tabel jejak no. 4–5 diisi pada 7 Desember 2026.
 5. **[Selesai – Azka]** Kalimat Dasar Data dikoreksi sesuai Tabel jejak no. 5 dan diunggah sebagai v1.1; tautan artefak sudah diperbarui.
 
@@ -312,4 +312,5 @@ Presentasi 7 slide ini memakai angka yang sama dengan infografik dan Tabel verif
 **Refleksi tim:**
 
 - **Azka (Tim 09):** pelajaran terbesar dari case ini adalah verifikasi tidak cukup dilakukan sekali. Kalimat "semua disiplin" yang sudah dikoreksi di v0.1 muncul lagi dalam bentuk lain saat layout ulang di Canva, dan uji pembaca tidak menangkapnya karena pertanyaannya tidak menyentuh kalimat itu. Ke depan, setiap perubahan desain harus diikuti pengecekan ulang seluruh kalimat, bukan hanya angkanya. Koordinasi dengan Tim 10 juga baru lancar setelah grup gabungan dibuat, jadi kanal bersama sebaiknya dibuat sejak hari pertama.
+- **Olsen Danilson Sitohang (Tim 10):** Pengerjaan kasus ini memberi dua pelajaran utama bagi saya. Pertama, dari sisi kolaborasi lintas tim, jeda komunikasi antara usulan awal (23 November 2026) dan terbentuknya grup koordinasi gabungan Tim 09–10 (5 Desember 2026) membuat penyusunan presentasi harus mengejar draf VKS dan infografik yang sudah lebih dulu dikerjakan Tim 09; ke depannya, kanal komunikasi tunggal dan kesepakatan pembagian tugas tertulis perlu dikunci sejak hari pertama. Kedua, dari sisi pemanfaatan AI (`P-V02` dan penyusunan draf slide), AI sangat membantu merapikan struktur TAIDA dan menekan durasi bicara menjadi 347 kata, tetapi tetap rawan menyelipkan ilustrasi di luar sumber atau menyamarkan batas antara hasil ukur langsung (`+0,47 SD`) dan perkiraan penulis (`±6%`). Mencocokkan 12 dari 12 angka naskah ke *Tabel verifikasi angka* membuktikan bahwa verifikasi manual dan penyertaan batasan studi secara eksplisit adalah kunci agar presentasi ilmiah tetap jujur pada paper aslinya.
 - **[TODO – Obert, Olsen, Lana]** refleksi masing-masing.
