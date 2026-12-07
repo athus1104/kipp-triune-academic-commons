@@ -77,4 +77,6 @@ Umpan balik bisa disampaikan lewat Issue di repositori kelas dengan templat **La
 - S-V01 sudah diuji dua pengguna di luar Tim 09 dan 10 (U01 dan U02, 6 Desember 2026) dengan data BPS; keduanya lulus rubrik (5/5 dan 4/5) dan membuat satu grafik dalam 16–19 menit.
 - S-V02 sudah direview Tim 11 ([PR #26](https://github.com/azral1962/kipp-triune-academic-commons/pull/26)) dan diuji dua pengguna di luar Tim 10 (Langkah 1–9 selesai dengan durasi presentasi akhir ≤ 5:00).
 - P-V02 v0.1 sudah diuji pada tiga skenario (T1–T3 menggunakan Gemini Neon, 6 Desember 2026) dengan data kasus C-V01.
-- **[TODO]** uji seluruh alur oleh minimal dua pengguna di luar Tim 09 dan 10, beserta bagian yang membingungkan, revisi, dan batasannya.
+- Bagian infografik dari alur ini diuji dua pengguna di luar Tim 09 dan 10 lewat skenario T4 Agent Package (U01 dan U02, 6 Desember 2026). Keduanya menyelesaikan satu infografik dengan angka yang cocok dengan paper, dalam 50 dan 55 menit. Yang membingungkan: memilih jenis grafik, memeriksa label tahun dan sumbu, serta membedakan effect size dari perkiraan penulis. Saran mereka dicatat untuk revisi P-V01 di spesifikasi Agent Package.
+- Infografik C-V01 diuji ke dua pembaca yang sama (uji pembaca lima pertanyaan); keduanya menjawab benar 5 dari 5.
+- Batasan: bagian presentasi (urutan 5–8) belum diuji pengguna sebagai satu alur, kedua penguji berasal dari prodi dan angkatan yang sama, dan U02 memakai paper yang sama dengan C-V01.
