@@ -7,7 +7,7 @@ theme: "visualization"
 owner: "Tim 09"
 priority: P1
 status: draft
-ai_usage: "ChatGPT digunakan untuk penyusunan prompt, pengujian, evaluasi keluaran, revisi, dan pendampingan dokumentasi. Validasi akhir manusia dan peer review belum selesai."
+ai_usage: "ChatGPT digunakan untuk penyusunan prompt, pengujian, evaluasi keluaran, revisi, dan pendampingan dokumentasi. Peer review telah diterima; pengujian ulang v0.3 dan validasi akhir manusia belum selesai."
 ---
 
 ## Tujuan, pengguna, dan batasan
@@ -61,7 +61,7 @@ Keputusan akhir mengenai isi, desain, interpretasi, dan validitas ilmiah tetap m
 
 ## Prompt siap dikustomisasi
 
-**Versi prompt: v0.2**
+**Versi prompt: v0.3**
 
 ```text
 Anda adalah asisten pendamping akademik dengan peran
@@ -100,9 +100,24 @@ pertanyaan klarifikasi secara ringkas dan terarah.
 
 Jangan mengisi kekurangan informasi dengan data rekaan.
 
-Jika sumber atau data utama belum tersedia, hentikan
-perancangan visual kuantitatif sampai informasi
-yang diperlukan diberikan.
+Jika informasi wajib belum tersedia, STOP pada
+tahap PERCEIVE.
+
+Jangan menjalankan tahap UNDERSTAND, DECIDE, ACT,
+maupun LEARN sebelum informasi wajib tersedia.
+
+Sampaikan informasi yang masih kurang dan ajukan
+pertanyaan klarifikasi secara ringkas dan terarah.
+
+Jangan menghasilkan VKS, alternatif visualisasi,
+rancangan grafik, atau tabel verifikasi sebelum
+informasi wajib terpenuhi.
+
+Lanjutkan workflow hanya setelah informasi wajib
+yang diperlukan tersedia.
+
+Ketidaklengkapan informasi opsional tidak menjadi
+alasan untuk menghentikan workflow.
 
 Pencarian sumber eksternal dapat ditawarkan apabila
 pengguna menyetujui dan alat pencarian tersedia.
@@ -331,6 +346,7 @@ dipahami mahasiswa.
 | --- | --- | --- |
 | v0.1 | 6 Desember 2026 | Prompt awal dan pengujian T01–T04 |
 | v0.2 | 6 Desember 2026 | Revisi berdasarkan hasil evaluasi pengujian awal |
+| v0.3 | 7 Desember 2026 | Revisi berdasarkan peer review Tim 10; pengujian ulang masih diperlukan |
 
 ### Perubahan v0.1 ke v0.2
 
@@ -344,6 +360,20 @@ dipahami mahasiswa.
 | R06 | T02: grafik tidak tampil dalam ekspor PDF | Menyediakan representasi data dan dokumentasi visual alternatif |
 | R07 | T03: daftar klarifikasi relatif panjang | Membedakan informasi wajib dan opsional |
 | R08 | T04: klaim pengguna memerlukan verifikasi tambahan | Memperkuat pemeriksaan klaim terhadap sumber asli |
+
+### Perubahan v0.2 ke v0.3
+
+| ID | Dasar evaluasi | Perubahan |
+| --- | --- | --- |
+| R09 | Peer review: dokumentasi model AI belum konsisten | Memperjelas informasi model berdasarkan catatan pengujian aktual |
+| R10 | Peer review: dokumentasi pengujian terlalu panjang | Membungkus dokumentasi pengujian awal v0.1 tanpa menghilangkan bukti |
+| R11 | Peer review: respons T03-R masih terlalu panjang | Menambahkan instruksi penghentian eksplisit pada tahap PERCEIVE |
+
+Revisi v0.3 dilakukan berdasarkan masukan Olsen
+Danilson Sitohang dari Tim 10 pada 7 Desember 2026.
+
+Efektivitas perubahan perilaku prompt masih perlu
+diperiksa melalui pengujian ulang terarah.
 
 ### Pengujian ulang v0.2
 
@@ -964,6 +994,9 @@ Contoh penerapan prompt dalam kasus paper ilmiah dapat dilihat pada [C-V01](../0
 
 ## Contoh input dan output aktual
 
+<details>
+<summary>Dokumentasi lengkap pengujian awal P-V01 v0.1 (T01–T04)</summary>
+
 ### T01 — Visualisasi paper Freeman dkk. (2014)
 
 **Tanggal pengujian:** 6 Desember 2026 (berdasarkan dokumentasi percakapan).
@@ -1444,6 +1477,8 @@ Respons aktual disimpan dalam dokumentasi
 percakapan penguji. Tidak ada keluaran
 yang diganti dengan contoh rekayasa.
 
+</details>
+
 ## Pengujian dan baseline
 
 ### Tujuan pengujian
@@ -1754,9 +1789,9 @@ tanggung jawab akademik mahasiswa.
 | Aspek | Keterangan |
 | --- | --- |
 | Layanan AI | ChatGPT |
-| Model | Belum tercatat secara konsisten pada dokumentasi pengujian |
+| Model | Luna 6.2 sebagaimana tercatat pada T01–T04, T01-R, dan T02-R. Model pada T03-R dan T04-R belum terdokumentasi. |
 | Tanggal pengujian | 6 Desember 2026 |
-| Versi prompt | v0.1 dan v0.2 |
+| Versi prompt | v0.1, v0.2, dan v0.3 (revisi berdasarkan peer review; pengujian ulang v0.3 masih diperlukan) |
 | Metode pengembangan | Penyusunan, pengujian, evaluasi, revisi, dan pengujian ulang |
 | Sumber pengujian | Paper ilmiah publik dan dataset sintetis |
 | Dokumentasi perubahan | Riwayat commit Git dan dokumentasi percakapan |
@@ -1815,11 +1850,53 @@ Artefak tidak dinyatakan telah tervalidasi
 hanya berdasarkan pemeriksaan yang dilakukan AI.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: Tim 10 (menunggu review).
-- Bukti uji: Pengujian baseline, T01–T04, dan T01-R–T04-R telah didokumentasikan. Uji pengguna eksternal dan validasi akhir manusia masih perlu dikonfirmasi.
-- Temuan dan revisi: Revisi v0.2 telah dilakukan berdasarkan hasil pengujian awal. Revisi berdasarkan peer review belum dilakukan.
-- Issue: [#49 — P-V01 Scientific Visual Designer](https://github.com/azral1962/kipp-triune-academic-commons/issues/49)
-- Pull Request: [#45 — Pengembangan, Pengujian, dan Revisi v0.2](https://github.com/azral1962/kipp-triune-academic-commons/pull/45)
-- Integrasi Agent Package: [PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11)
 
-> **Status DRAFT:** berkas ini telah memuat rancangan awal prompt. Pengujian, verifikasi manusia, dan peer review belum selesai.
+### Peer review Tim 10
+
+- **Reviewer:** Olsen Danilson Sitohang (Tim 10).
+- **Tanggal:** 7 Desember 2026.
+- **Keputusan reviewer:** Approve, sebagaimana tertulis dalam isi review.
+- **Bukti review:** [PR #45](https://github.com/azral1962/kipp-triune-academic-commons/pull/45)
+
+### Temuan dan tindak lanjut
+
+| Temuan reviewer | Tindak lanjut | Status |
+| --- | --- | --- |
+| Dokumentasi model AI belum konsisten | Memperjelas informasi model sesuai catatan pengujian | Diperbaiki |
+| Dokumentasi pengujian terlalu panjang | Membungkus dokumentasi pengujian v0.1 menggunakan tag details | Diperbaiki; perlu pemeriksaan render |
+| Respons T03-R masih terlalu panjang | Menambahkan instruksi STOP pada tahap PERCEIVE melalui prompt v0.3 | Direvisi; menunggu pengujian ulang |
+
+### Bukti pengujian
+
+Pengujian baseline, T01–T04, dan T01-R–T04-R
+telah didokumentasikan.
+
+Pengujian ulang v0.3 diperlukan untuk memastikan
+perubahan instruksi PERCEIVE bekerja sesuai tujuan
+tanpa mengganggu workflow pada masukan lengkap.
+
+Uji pengguna eksternal dan validasi akhir manusia
+masih perlu dikonfirmasi.
+
+### Refleksi pengembangan
+
+Peer review memberikan masukan mengenai pentingnya
+konsistensi dokumentasi, keterbacaan artefak,
+dan ketegasan instruksi prompt.
+
+Pengembangan prompt tidak hanya berfokus pada
+kelengkapan instruksi, tetapi juga pada efisiensi
+respons, kemudahan penggunaan, dan kemampuan AI
+untuk berhenti ketika informasi belum mencukupi.
+
+### Tautan kontribusi
+
+- Issue: [#49 — P-V01 Scientific Visual Designer](https://github.com/azral1962/kipp-triune-academic-commons/issues/49)
+- Pull Request: [#45 — Pengembangan P-V01](https://github.com/azral1962/kipp-triune-academic-commons/pull/45)
+- Integrasi Agent Package: [PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11)
+- Peer review lintas tim: [PR #33 — P-C02 Tim 08](https://github.com/azral1962/kipp-triune-academic-commons/pull/33)
+
+> **Status DRAFT:** Peer review Tim 10 telah diterima.
+> Revisi v0.3 telah disusun, tetapi pengujian ulang,
+> uji pengguna eksternal, dan validasi akhir manusia
+> masih perlu diselesaikan.
